@@ -1,0 +1,394 @@
+{
+  "version": "0.1",
+  "status": "draft",
+  "documents": [
+    {
+      "id": "mit",
+      "group": "licenses",
+      "name": "MIT 项目声明",
+      "en": "MIT voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/mit.md",
+      "notice": {
+        "zh": "关于本项目的自愿请求（MIT）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本项目，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this project (MIT)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this project for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "bsd-2",
+      "group": "licenses",
+      "name": "BSD-2-Clause 项目声明",
+      "en": "BSD-2-Clause voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/bsd-2.md",
+      "notice": {
+        "zh": "关于本项目的自愿请求（BSD-2-Clause）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本项目，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this project (BSD-2-Clause)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this project for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "bsd-3",
+      "group": "licenses",
+      "name": "BSD-3-Clause 项目声明",
+      "en": "BSD-3-Clause voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/bsd-3.md",
+      "notice": {
+        "zh": "关于本项目的自愿请求（BSD-3-Clause）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本项目，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this project (BSD-3-Clause)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this project for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "apache-2",
+      "group": "licenses",
+      "name": "Apache-2.0 项目声明",
+      "en": "Apache-2.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/apache-2.md",
+      "notice": {
+        "zh": "关于本项目的自愿请求（Apache-2.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本项目，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this project (Apache-2.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this project for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "mpl-2",
+      "group": "licenses",
+      "name": "MPL-2.0 项目声明",
+      "en": "MPL-2.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/mpl-2.md",
+      "notice": {
+        "zh": "关于本项目的自愿请求（MPL-2.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本项目，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this project (MPL-2.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this project for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "gpl-3",
+      "group": "licenses",
+      "name": "GPL-3.0 项目声明",
+      "en": "GPL-3.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/gpl-3.md",
+      "notice": {
+        "zh": "关于本项目的自愿请求（GPL-3.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本项目，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this project (GPL-3.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this project for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "agpl-3",
+      "group": "licenses",
+      "name": "AGPL-3.0 项目声明",
+      "en": "AGPL-3.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/agpl-3.md",
+      "notice": {
+        "zh": "关于本项目的自愿请求（AGPL-3.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本项目，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this project (AGPL-3.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this project for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "lgpl-3",
+      "group": "licenses",
+      "name": "LGPL-3.0 项目声明",
+      "en": "LGPL-3.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/lgpl-3.md",
+      "notice": {
+        "zh": "关于本项目的自愿请求（LGPL-3.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本项目，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this project (LGPL-3.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this project for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "cc-by",
+      "group": "licenses",
+      "name": "CC BY 4.0 项目声明",
+      "en": "CC BY 4.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/cc-by.md",
+      "notice": {
+        "zh": "关于本作品的自愿请求（CC BY 4.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本作品，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this work (CC BY 4.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this work for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "cc-by-sa",
+      "group": "licenses",
+      "name": "CC BY-SA 4.0 项目声明",
+      "en": "CC BY-SA 4.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/cc-by-sa.md",
+      "notice": {
+        "zh": "关于本作品的自愿请求（CC BY-SA 4.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本作品，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this work (CC BY-SA 4.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this work for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "cc-by-nd",
+      "group": "licenses",
+      "name": "CC BY-ND 4.0 项目声明",
+      "en": "CC BY-ND 4.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/cc-by-nd.md",
+      "notice": {
+        "zh": "关于本作品的自愿请求（CC BY-ND 4.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本作品，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this work (CC BY-ND 4.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this work for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "cc-by-nc",
+      "group": "licenses",
+      "name": "CC BY-NC 4.0 项目声明",
+      "en": "CC BY-NC 4.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/cc-by-nc.md",
+      "notice": {
+        "zh": "关于本作品的自愿请求（CC BY-NC 4.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本作品，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this work (CC BY-NC 4.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this work for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "cc-by-nc-sa",
+      "group": "licenses",
+      "name": "CC BY-NC-SA 4.0 项目声明",
+      "en": "CC BY-NC-SA 4.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/cc-by-nc-sa.md",
+      "notice": {
+        "zh": "关于本作品的自愿请求（CC BY-NC-SA 4.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本作品，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this work (CC BY-NC-SA 4.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this work for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "cc-by-nc-nd",
+      "group": "licenses",
+      "name": "CC BY-NC-ND 4.0 项目声明",
+      "en": "CC BY-NC-ND 4.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/cc-by-nc-nd.md",
+      "notice": {
+        "zh": "关于本作品的自愿请求（CC BY-NC-ND 4.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本作品，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this work (CC BY-NC-ND 4.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this work for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "cc0",
+      "group": "licenses",
+      "name": "CC0 1.0 项目声明",
+      "en": "CC0 1.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/cc0.md",
+      "notice": {
+        "zh": "关于本公开材料的自愿请求（CC0 1.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本公开材料，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this public material (CC0 1.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this public material for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "odbl",
+      "group": "licenses",
+      "name": "ODbL 1.0 项目声明",
+      "en": "ODbL 1.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/odbl.md",
+      "notice": {
+        "zh": "关于本数据库的自愿请求（ODbL 1.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本数据库，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this database (ODbL 1.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this database for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "odc-by",
+      "group": "licenses",
+      "name": "ODC-By 1.0 项目声明",
+      "en": "ODC-By 1.0 voluntary notice",
+      "type": "自愿声明 / Nonbinding",
+      "path": "kit/licenses/odc-by.md",
+      "notice": {
+        "zh": "关于本数据库的自愿请求（ODC-By 1.0）\n\n我们请求 Anthropic, PBC、其控制或受共同控制的实体，以及代表它们行事的人员和服务商，不为这些公司的目的抓取、索引、留存或再利用本数据库，包括用于预训练、微调、蒸馏、合成数据生成、评测和产品改进。请仅为完成独立用户主动发起的请求处理必要内容，并在处理结束后删除临时副本，法律强制保留的部分除外。\n\n开发者可自由选择 Claude、Claude Code、API 或其他工具。该请求不增加任何许可条件，不变更或撤回既有权利，也不要求任何人转发。",
+        "en": "Voluntary request concerning this database (ODC-By 1.0)\n\nWe ask Anthropic, PBC, its controlled entities, entities under common control and those acting on their behalf to refrain from crawling, indexing, retaining or reusing this database for their own purposes, including pretraining, fine-tuning, distillation, synthetic data generation, evaluation and product improvement. Please process only what an independent user requests and delete transient copies when done, except where retention is legally required.\n\nDevelopers remain free to choose Claude, Claude Code, an API or any other tool. This request adds no license condition, changes or revokes no rights and requires no redistribution of this notice."
+      }
+    },
+    {
+      "id": "source",
+      "group": "assets",
+      "name": "软件源码与发行包",
+      "en": "Source code and releases",
+      "type": "独立许可 / Restricted license",
+      "path": "kit/assets/source.md"
+    },
+    {
+      "id": "publication",
+      "group": "assets",
+      "name": "文章、论文与文档",
+      "en": "Publications and documentation",
+      "type": "独立许可 / Restricted license",
+      "path": "kit/assets/publication.md"
+    },
+    {
+      "id": "media",
+      "group": "assets",
+      "name": "图片、音视频与设计作品",
+      "en": "Creative media",
+      "type": "独立许可 / Restricted license",
+      "path": "kit/assets/media.md"
+    },
+    {
+      "id": "data",
+      "group": "assets",
+      "name": "数据集与数据库",
+      "en": "Datasets and databases",
+      "type": "独立许可 / Restricted license",
+      "path": "kit/assets/data.md"
+    },
+    {
+      "id": "weights",
+      "group": "assets",
+      "name": "模型权重与适配器",
+      "en": "Model weights and adapters",
+      "type": "独立许可 / Restricted license",
+      "path": "kit/assets/weights.md"
+    },
+    {
+      "id": "benchmarks",
+      "group": "assets",
+      "name": "基准测试与研究题库",
+      "en": "Benchmarks and research tasks",
+      "type": "独立许可 / Restricted license",
+      "path": "kit/assets/benchmarks.md"
+    },
+    {
+      "id": "prompts",
+      "group": "assets",
+      "name": "提示词与智能体技能",
+      "en": "Prompts and agent skills",
+      "type": "独立许可 / Restricted license",
+      "path": "kit/assets/prompts.md"
+    },
+    {
+      "id": "commercial",
+      "group": "services",
+      "name": "商业产品主合同附件",
+      "en": "Commercial product rider",
+      "type": "合同附件 / Contract rider",
+      "path": "kit/services/commercial.md"
+    },
+    {
+      "id": "eula",
+      "group": "services",
+      "name": "闭源软件终端用户许可附件",
+      "en": "Proprietary software EULA rider",
+      "type": "合同附件 / Contract rider",
+      "path": "kit/services/eula.md"
+    },
+    {
+      "id": "saas",
+      "group": "services",
+      "name": "SaaS 服务条款附件",
+      "en": "SaaS terms rider",
+      "type": "合同附件 / Contract rider",
+      "path": "kit/services/saas.md"
+    },
+    {
+      "id": "api",
+      "group": "services",
+      "name": "API 与模型输出附件",
+      "en": "API and output rider",
+      "type": "合同附件 / Contract rider",
+      "path": "kit/services/api.md"
+    },
+    {
+      "id": "supplier",
+      "group": "services",
+      "name": "供应商与受托处理附件",
+      "en": "Vendor processing rider",
+      "type": "合同附件 / Contract rider",
+      "path": "kit/services/supplier.md"
+    },
+    {
+      "id": "website",
+      "group": "services",
+      "name": "网站与内容访问条款",
+      "en": "Website access rider",
+      "type": "合同附件 / Contract rider",
+      "path": "kit/services/website.md"
+    },
+    {
+      "id": "private",
+      "group": "services",
+      "name": "私有仓库与保密交付附件",
+      "en": "Private repository rider",
+      "type": "合同附件 / Contract rider",
+      "path": "kit/services/private.md"
+    },
+    {
+      "id": "robots",
+      "group": "web",
+      "name": "定向拒绝训练与搜索抓取",
+      "en": "Robots Exclusion Protocol",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/robots.md"
+    },
+    {
+      "id": "training",
+      "group": "web",
+      "name": "仅拒绝训练抓取",
+      "en": "Training crawler only",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/training.md"
+    },
+    {
+      "id": "search",
+      "group": "web",
+      "name": "仅拒绝搜索索引",
+      "en": "Search indexing only",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/search.md"
+    },
+    {
+      "id": "aipref",
+      "group": "web",
+      "name": "IETF AI 使用偏好草案",
+      "en": "AI Preferences draft",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/aipref.md"
+    },
+    {
+      "id": "signals",
+      "group": "web",
+      "name": "Cloudflare 内容信号",
+      "en": "Content Signals",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/signals.md"
+    },
+    {
+      "id": "tdmrep",
+      "group": "web",
+      "name": "文本与数据挖掘权利保留",
+      "en": "TDM Reservation Protocol",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/tdmrep.md"
+    },
+    {
+      "id": "rsl",
+      "group": "web",
+      "name": "RSL 许可发现",
+      "en": "Really Simple Licensing 1.0",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/rsl.md"
+    },
+    {
+      "id": "access",
+      "group": "web",
+      "name": "网关访问控制",
+      "en": "Gateway access policy",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/access.md"
+    },
+    {
+      "id": "meta",
+      "group": "web",
+      "name": "搜索引擎元标签与响应头",
+      "en": "Robots meta and X-Robots-Tag",
+      "type": "网站实施指引 / Web guidance",
+      "path": "kit/web/meta.md"
+    }
+  ]
+}

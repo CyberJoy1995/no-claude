@@ -28,6 +28,8 @@ def cli(script, *args, ok=True):
     return r.stdout
 
 
+cli("bundle_skill.py", "--check")
+print(cli("check_adoption.py").strip())
 docs = json.loads((base / "kit/index.json").read_text(encoding="utf-8"))["documents"]
 check(len(docs) == len({d["id"] for d in docs}) == 40, "catalogue IDs")
 check(

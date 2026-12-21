@@ -16,6 +16,14 @@
 
 我们呼吁 Anthropic 尊重作者对作品用途的选择，让独立研究者有机会开展同样的研究。倡议不限制开发者使用 Claude 或 Claude Code。
 
+## Agent 接入
+
+[接入与核对](docs/agents.md) · [Skill](skills/no-claude-proposal/SKILL.md) · [机器可读目录](kit/index.json)
+
+> 阅读 https://github.com/CyberJoy1995/no-claude-project/blob/main/AGENTS.md ，按当前项目的许可与用途推荐声明，预览改动。保留原许可，暂不写入或提交 PR。
+
+维护者选定后，离线工具可生成独立的 `NO-CLAUDE.md`。无需账号或运行时依赖。
+
 ## 背景
 
 2026 年 12 月 18 日，Anthropic [公布研究限制计划](https://www.anthropic.com/news/expanding-safeguards-ai-research)。从下一代 Opus 开始，外部用户借助该模型开展大语言模型预训练研究的请求将受到限制，范围包括小模型实验。公司将此归因于安全风险，其内部研究模型不受同等限制。普通编程不在这项措施的目标范围内。

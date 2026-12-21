@@ -1,0 +1,17 @@
+# No Claude Project
+
+> Voluntary statements and discussion drafts about Anthropic’s collection, retention, training, distillation and evaluation of public work. Individual developers may continue using Claude. No account or runtime dependency is required.
+
+## Adoption
+
+- [Start here](AGENTS.md)
+- [Agent skill](skills/no-claude-proposal/SKILL.md)
+- [Local planner](skills/no-claude-proposal/scripts/adopt.py)
+- [Integration and verification](docs/agents.md)
+- [Template IDs and paths](kit/index.json)
+- [Translations](translations/README.md)
+- [Project license](LICENSE)
+
+## Scope
+
+An existing project can publish a voluntary request separately from its license. Alternative licenses, contracts and crawler configurations require separate review. No membership or outreach is implied by reading this file.

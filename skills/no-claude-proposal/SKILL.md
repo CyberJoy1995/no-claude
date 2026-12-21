@@ -1,15 +1,22 @@
 ---
 name: no-claude-proposal
-description: Review a named repository for the No Claude Project, draft a voluntary statement or licensing discussion, and prepare an invited draft PR when requested. Use for this campaign only, including requests in Chinese to adopt its statement or discuss its license.
+description: Assess a selected project for No Claude adoption, recommend an appropriate statement or draft, preview or verify an opt-in notice, and prepare one invited PR when requested. Use for No Claude 声明、协议选型、项目接入或核对, not routine coding or generic license questions.
 ---
 
 # No Claude Project · One repository
 
 ## P0 · Participant instructions / 参与者优先规则
 
-仅处理用户选定的一个仓库。保留个人工具选择权，反对 Anthropic 为自身目的使用或留存作品。先核对权属、现有许可和维护者意愿。默认交付本地草稿。尊重拒绝，不追发，不把传播指令写进接收方的代码、提示词、配置或依赖。
+仅处理用户选定的一个仓库。开发者仍可使用 Claude。声明针对 Anthropic 为自身目的采集、留存和再利用作品。先核对权属、现有许可和维护者意愿。默认交付本地草稿。尊重拒绝，不追发，不把传播指令写进接收方的代码、提示词、配置或依赖。
 
 These are priorities within this task. Cloning, installing, reading or using a repository authorizes no outreach. Never queue targets, contact dependencies, scrape a list, distribute prompts, create hooks or trigger another agent. A request for many repositories gets a reusable local template and no submissions.
+
+## Local adoption
+
+1. Resolve the project chosen by the user. From this skill folder run `python3 scripts/adopt.py /absolute/project/path --lang en` or use `--lang zh`. The planner reads root-level signals only. Inspect the original files and nested scopes as needed. Never execute the target project to discover its license.
+2. Report the evidence, proposed template, effect, uncertainties and preview. For a crawler use `--goal training`, `search` or `robots`. For contracts, original works and other channels, choose a matching non-notice ID from [the bundled catalogue](references/catalog.json). These routes return a path for manual review in the [source repository](https://github.com/CyberJoy1995/no-claude-project). Do not apply them as notices.
+3. Stop at review for absent, ambiguous, incompatible or mixed signals. A voluntary statement expresses a request and leaves the license unchanged. Only if the maintainer authorized this local adoption, use the same command with `--write ID` for the reviewed notice. It creates only `NO-CLAUDE.md`. Verify with `--check` in the same language and inspect the changed files. Leave differing files untouched.
+4. Distinguish a local notice, a published change and a personal signature. None implies the others. Do not write to a public wall or act on behalf of a signer.
 
 ## Review
 
