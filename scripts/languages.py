@@ -21,22 +21,46 @@ idx = [
     "以下为倡议和自愿声明译稿。合同与许可正文目前提供中英文。译文尚待母语校对。",
     "",
 ]
+sections = {
+    "fr": (
+        "Contexte",
+        "Le 18 décembre 2026, Anthropic a annoncé des restrictions sur les recherches externes consacrées au préentraînement des grands modèles de langage à partir de la prochaine version d’Opus. Les modèles de recherche internes ne sont pas soumis aux mêmes restrictions.",
+        "Appel",
+        "Déclaration volontaire",
+        "Utilisation",
+        "Pour un projet sous licence MIT, Apache ou GPL, ajoutez la déclaration dans une section distincte du README. Conservez la licence et les mentions d’origine. Les [modèles](../kit/README.md) sont disponibles en chinois et en anglais.",
+    ),
+    "ru": (
+        "Контекст",
+        "18 декабря 2026 года Anthropic объявила, что начиная со следующей версии Opus ограничит использование модели внешними исследователями для изучения предварительного обучения больших языковых моделей. На внутренние исследовательские модели компании такие ограничения не распространяются.",
+        "Обращение",
+        "Добровольное заявление",
+        "Применение",
+        "В проекте под лицензией MIT, Apache или GPL разместите заявление в отдельном разделе README. Сохраните исходную лицензию и сведения об авторстве. [Шаблоны](../kit/README.md) доступны на китайском и английском языках.",
+    ),
+}
 for code, (lang, h1, h2) in titles.items():
     aim, request, limit = notices[code]
     direction = "rtl" if code in ["ar", "fa"] else "ltr"
+    intro, notice, usage = "", "---", ""
+    if code in sections:
+        context, background, appeal, heading, use, instructions = sections[code]
+        intro = f"## {context}\n\n{background}\n\n## {appeal}\n\n"
+        notice = "## " + heading
+        usage = f"\n\n## {use}\n\n{instructions}"
     (root / (code + ".md")).write_text(f'''# No Claude Project · {lang}
 
 <div dir="{direction}" lang="{code}">
 
-**{h1} {h2}**
+{intro}**{h1} {h2}**
 
 {aim}
 
----
+{notice}
 
 {request}
 
-{limit}
+{limit}{usage}
 
 </div>
 

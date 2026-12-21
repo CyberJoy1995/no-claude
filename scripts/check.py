@@ -71,6 +71,17 @@ for path in base.rglob("*.md"):
         check((path.parent / relative.split("#")[0]).exists(), (path, relative))
     check(content.count("```") % 2 == 0, path)
 locales = json.loads((base / "translations/statement.json").read_text(encoding="utf-8"))
+for filename in ["README.md", "README.en.md"]:
+    page = (base / filename).read_text(encoding="utf-8")
+    top, extra = page.split("<details>", 1)
+    menu = top + extra.split("</details>", 1)[0]
+    for code in locales:
+        url = {"zh-Hans": "README.md", "en": "README.en.md"}.get(code)
+        if not url or url == filename:
+            url = f"translations/{code}.md"
+        check(menu.count(f"]({url})") == 1, (filename, code))
+        if code in {"zh-Hans", "en", "fr", "ru"}:
+            check(f"]({url})" in top, (filename, code))
 for code in locales:
     check(
         "Anthropic"

@@ -1,14 +1,36 @@
 # No Claude Project
 
-[中文](README.md) · [Languages](translations/README.md) · [Open letter](docs/position.en.md) · [Document library](kit/README.md) · [Sources](assets/SOURCES.md)
+[中文](README.md) · [English](translations/en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md)<br>
+[Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md) · [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md)
 
-**When Anthropic trains models on publicly shared work, we want other people to have the opportunity to do the same research.**
+<details>
+<summary>More languages</summary>
+
+[繁體中文](translations/zh-Hant.md) · [Italiano](translations/it.md) · [Türkçe](translations/tr.md) · [Tiếng Việt](translations/vi.md) · [Nederlands](translations/nl.md) · [Polski](translations/pl.md) · [Українська](translations/uk.md) · [فارسی](translations/fa.md)
+
+</details>
+
+[Open letter](docs/position.en.md) · [40 documents](kit/README.md) · [Sources](assets/SOURCES.md)
+
+We call on Anthropic to respect how authors want their work used and to give independent researchers access to the same research opportunities. Developers can continue to use Claude and Claude Code.
+
+## Background
 
 On December 18, 2026, Anthropic [announced plans](https://www.anthropic.com/news/expanding-safeguards-ai-research) to block external LLM pretraining research starting with its next Opus, including small experiments. It described safety risks and an exemption for its own internal research models. Ordinary coding is outside the intended scope.
 
-The next day, The Shop published [MIT + NO CLAUDE](https://github.com/the-shop/mitnc). This project explores how authors can respond without asking developers to stop using Claude.
+The next day, The Shop published [MIT + NO CLAUDE](https://github.com/the-shop/mitnc). The license excludes Anthropic and specified related parties.
 
-## Choose a document
+## Appeal
+
+We call on Anthropic to publish the scope of research restrictions, provide a process for appeals and review, disclose how it collects and retains material for training, distillation and evaluation, and respect authors’ decisions about further use.
+
+## Statement
+
+Developers may use Claude and Claude Code to process material they are authorized to use. The proposed terms address the provider’s collection, retention and reuse of that material for its own purposes. Existing confidentiality, privacy and third-party obligations remain in effect.
+
+The campaign statement is available in [20 languages](translations/README.md). The license and contract drafts are in Chinese and English.
+
+## Documents
 
 | Goal | Starting point | Effect |
 | --- | --- | --- |
@@ -20,7 +42,7 @@ The next day, The Shop published [MIT + NO CLAUDE](https://github.com/the-shop/m
 
 These 40 bilingual drafts are pending legal review. No notice retracts existing permission. Check contributor rights, mandatory exceptions and prior grants. Party-specific exclusions fall outside the [Open Source Definition](https://opensource.org/osd). Never insert them into a standard license.
 
-## Use the kit
+## Usage
 
 Run these examples from the project root with Python 3.9+. The scripts use only the standard library. Output files must be new.
 
@@ -33,6 +55,12 @@ python3 scripts/export.py source --lang en --holder 'Example contributors' \
 
 For a website, merge [the rules](kit/web/robots.txt) at the root of each origin and inspect existing exceptions. They address training and indexing without specifically blocking Claude-User or Claude-Agent. Read [Anthropic’s crawler documentation](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler). A preference does not secure a private resource or delete prior copies.
 
-[Browse IDs](kit/index.json) · [Contribute](CONTRIBUTING.md) · [Prepare one invited proposal](skills/no-claude-proposal/SKILL.md)
+## Repository
+
+[Document IDs](kit/index.json) · [Contributions](CONTRIBUTING.md) · [Proposal skill](skills/no-claude-proposal/SKILL.md)
+
+The signature wall is maintained separately. Its source code and participant data are outside the scope of this repository and its license.
+
+The proposal tool is intended for projects under the user's control or projects that invite proposals. Cloning, installing and using the templates triggers no automated submissions.
 
 This repository preserves The Shop's [original text](upstream/README.md) and [MITNC-1.0](LICENSE) terms. It is source-available. Third-party material retains its own terms, including the [Unicode data](translations/UNICODE-LICENSE.txt). No template changes a project's license automatically.
