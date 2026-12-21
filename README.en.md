@@ -1,4 +1,4 @@
-[![No Claude · We share our work openly. Research should be open to everyone.](assets/banner-en.png)](https://noclaude.spacepixel.cn/)
+[![No Claude · Even without Claude, humanity will keep exploring the stars.](assets/banner-en.png)](https://noclaude.spacepixel.cn/)
 
 **[World signature wall](https://noclaude.spacepixel.cn/)**　·　[Use the notice](USE.md)　·　[Catalogue](kit/README.md)　·　[Agent guide](docs/agents.md)　·　[Releases](https://github.com/CyberJoy1995/no-claude/releases)
 

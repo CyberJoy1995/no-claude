@@ -1,4 +1,4 @@
-[![No Claude · 我们愿意开源作品，也希望研究的机会向所有人开放。](assets/banner-zh.png)](https://noclaude.spacepixel.cn/)
+[![No Claude · 即使没有 Claude，人类依然会探索星辰大海。](assets/banner-zh.png)](https://noclaude.spacepixel.cn/)
 
 **[世界签名墙](https://noclaude.spacepixel.cn/)**　·　[引用声明](USE.md)　·　[协议库](kit/README.md)　·　[Agent 接入](docs/agents.md)　·　[版本下载](https://github.com/CyberJoy1995/no-claude/releases)
 
