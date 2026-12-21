@@ -1,6 +1,6 @@
 # Cloudflare 内容信号 / Content Signals
 
-No Claude Project · signals · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · signals · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　适用于使用 Content-Signal 的站点。
 

@@ -1,6 +1,6 @@
 # 搜索引擎元标签与响应头 / Robots meta and X-Robots-Tag
 
-No Claude Project · meta · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · meta · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　适用于网页、PDF 和图片的发布审核。
 

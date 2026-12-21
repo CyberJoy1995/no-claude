@@ -1,6 +1,6 @@
 # 供应商与受托处理附件 / Vendor processing rider
 
-No Claude Project · supplier · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · supplier · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **合同附件 / Contract rider**　须纳入双方接受的合同。仅在网页上张贴不能证明第三方已同意。
 

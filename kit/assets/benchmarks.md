@@ -1,6 +1,6 @@
 # 基准测试与研究题库 / Benchmarks and research tasks
 
-No Claude Project · benchmarks · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · benchmarks · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **独立许可 / Restricted license**　仅适用于有权独立授权的新作品或新版本。含主体限制，采用后属于受限许可，勿标成 MIT 或 OSI 开源。
 

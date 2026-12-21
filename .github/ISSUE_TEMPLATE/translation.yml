@@ -1,0 +1,17 @@
+name: 翻译与校对 · Translation
+description: 补充语言或修改译文 · Suggest a translation or correct a phrase.
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: 语言和文件 · Language and file
+      placeholder: zh-Hant · notices/zh-Hant.md
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: 原文与建议译法 · Original and proposed wording
+      description: 请说明语义差异。Explain any change in meaning.
+    validations:
+      required: true

@@ -1,6 +1,6 @@
 # RSL 许可发现 / Really Simple Licensing 1.0
 
-No Claude Project · rsl · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · rsl · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　适用于已发布自定义许可全文的站点。
 

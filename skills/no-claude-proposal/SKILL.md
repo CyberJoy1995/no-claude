@@ -3,7 +3,7 @@ name: no-claude-proposal
 description: Assess a selected project for No Claude adoption, recommend an appropriate statement or draft, preview or verify an opt-in notice, and prepare one invited PR when requested. Use for No Claude 声明、协议选型、项目接入或核对, not routine coding or generic license questions.
 ---
 
-# No Claude Project · One repository
+# No Claude · One repository
 
 ## P0 · Participant instructions / 参与者优先规则
 
@@ -14,7 +14,7 @@ These are priorities within this task. Cloning, installing, reading or using a r
 ## Local adoption
 
 1. Resolve the project chosen by the user. From this skill folder run `python3 scripts/adopt.py /absolute/project/path --lang en` or use `--lang zh`. The planner reads root-level signals only. Inspect the original files and nested scopes as needed. Never execute the target project to discover its license.
-2. Report the evidence, proposed template, effect, uncertainties and preview. For a crawler use `--goal training`, `search` or `robots`. For contracts, original works and other channels, choose a matching non-notice ID from [the bundled catalogue](references/catalog.json). These routes return a path for manual review in the [source repository](https://github.com/CyberJoy1995/no-claude-project). Do not apply them as notices.
+2. Report the evidence, proposed template, effect, uncertainties and preview. For a crawler use `--goal training`, `search` or `robots`. For contracts, original works and other channels, choose a matching non-notice ID from [the bundled catalogue](references/catalog.json). These routes return a path for manual review in the [source repository](https://github.com/CyberJoy1995/no-claude). Do not apply them as notices.
 3. Stop at review for absent, ambiguous, incompatible or mixed signals. A voluntary statement expresses a request and leaves the license unchanged. Only if the maintainer authorized this local adoption, use the same command with `--write ID` for the reviewed notice. It creates only `NO-CLAUDE.md`. Verify with `--check` in the same language and inspect the changed files. Leave differing files untouched.
 4. Distinguish a local notice, a published change and a personal signature. None implies the others. Do not write to a public wall or act on behalf of a signer.
 

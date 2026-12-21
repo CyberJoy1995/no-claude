@@ -73,6 +73,16 @@ for path in base.rglob("*.md"):
         check((path.parent / relative.split("#")[0]).exists(), (path, relative))
     check(content.count("```") % 2 == 0, path)
 locales = json.loads((base / "translations/statement.json").read_text(encoding="utf-8"))
+single = base / "notices"
+check({p.stem for p in single.glob("*.md")} == set(locales), "standalone languages")
+bilingual = (base / "NO-CLAUDE.md").read_text(encoding="utf-8")
+for row in (base / "translations/notices.tsv").read_text(encoding="utf-8").splitlines():
+    code, _, request, limit = row.split("\t")
+    content = (single / f"{code}.md").read_text(encoding="utf-8")
+    check(request in content and limit in content, code)
+    if code in ("en", "zh-Hans"):
+        check(request in bilingual and limit in bilingual, "bilingual notice")
+ET.parse(base / "badge.svg")
 for filename in ["README.md", "README.en.md"]:
     page = (base / filename).read_text(encoding="utf-8")
     top, extra = page.split("<details>", 1)

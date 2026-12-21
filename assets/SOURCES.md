@@ -14,3 +14,9 @@
 - [@saranormous](https://x.com/saranormous/status/2134479811863322876) · 评论媒体对争议的报道
 
 图标来自 [Simple Icons 16.41.0](https://www.npmjs.com/package/simple-icons/v/16.41.0)，见[许可](SIMPLE-ICONS-LICENSE.md)。商标、帖子和头像归各自权利人。素材仅用于说明本次公共讨论，不随协议模板授权。
+
+## 网站预览 · Website preview
+
+[预览图](../docs/preview.md)取自 No Claude 本机演示环境。地图、人数和名片展示采用虚构样本。签名工作台中的行星图案是专为演示绘制的测试笔迹。第三方图形沿用各自许可。
+
+Screenshots show a local demo and fictional entries. Geographic outlines use [Natural Earth](https://www.naturalearthdata.com/), with location attribution to [DB-IP](https://db-ip.com/). Credits include [flag-icons](preview/credits/flag-icons-LICENSE.txt), [Lucide](preview/credits/Lucide-LICENSE.txt), [Caveat](preview/credits/Caveat-LICENSE.txt) and [Simple Icons](SIMPLE-ICONS-LICENSE.md). The public posts in the library screenshot are linked above.

@@ -1,6 +1,6 @@
 # 提示词与智能体技能 / Prompts and agent skills
 
-No Claude Project · prompts · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · prompts · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **独立许可 / Restricted license**　仅适用于有权独立授权的新作品或新版本。含主体限制，采用后属于受限许可，勿标成 MIT 或 OSI 开源。
 

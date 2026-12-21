@@ -1,4 +1,4 @@
-# No Claude Project · Italiano
+# No Claude · Italiano
 
 <div dir="ltr" lang="it">
 

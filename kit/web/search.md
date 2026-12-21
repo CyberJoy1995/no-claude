@@ -1,6 +1,6 @@
 # 仅拒绝搜索索引 / Search indexing only
 
-No Claude Project · search · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · search · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　适用于单独控制搜索索引的域名。
 

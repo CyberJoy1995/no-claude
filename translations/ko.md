@@ -1,4 +1,4 @@
-# No Claude Project · 한국어
+# No Claude · 한국어
 
 <div dir="ltr" lang="ko">
 

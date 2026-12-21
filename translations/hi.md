@@ -1,4 +1,4 @@
-# No Claude Project · हिन्दी
+# No Claude · हिन्दी
 
 <div dir="ltr" lang="hi">
 

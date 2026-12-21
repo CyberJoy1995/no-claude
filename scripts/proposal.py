@@ -25,10 +25,10 @@ if not re.fullmatch(
 print("# " + args.project)
 if args.lang == "zh":
     print(
-        "本地讨论稿。维护者邀请、许可及重复提案均待人工核实。\n\n建议仅在项目文档中说明对 Anthropic 再利用作品的意愿。保留所有许可文件和现有权利。本稿使用 No Claude Project 模板生成。\n"
+        "本地讨论稿。维护者邀请、许可及重复提案均待人工核实。\n\n建议仅在项目文档中说明对 Anthropic 再利用作品的意愿。保留所有许可文件和现有权利。本稿使用 No Claude 模板生成。\n"
     )
 else:
     print(
-        "Local draft. Verify the invitation, license and prior discussions first.\n\nProposed documentation-only notice on reuse by Anthropic. Keep all licenses and rights unchanged. Generated with a No Claude Project template.\n"
+        "Local draft. Verify the invitation, license and prior discussions first.\n\nProposed documentation-only notice on reuse by Anthropic. Keep all licenses and rights unchanged. Generated with a No Claude template.\n"
     )
 print(export(args.notice, args.lang, {}))

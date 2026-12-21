@@ -1,4 +1,4 @@
 interface:
-  display_name: "No Claude Project"
+  display_name: "No Claude"
   short_description: "Preview, adopt or check a voluntary project notice"
   default_prompt: "Use $no-claude-proposal to assess this project and preview the matching notice without writing files."

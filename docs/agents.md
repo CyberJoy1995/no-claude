@@ -6,9 +6,9 @@
 
 把下面这段交给项目里的 Agent 即可。也可以直接在本地执行命令。
 
-> 阅读 https://github.com/CyberJoy1995/no-claude-project/blob/main/AGENTS.md ，检查当前项目的许可和用途，给出匹配的 No Claude 声明或草案、理由与文件预览。保留原许可。先不要改文件或对外提交。
+> 阅读 https://github.com/CyberJoy1995/no-claude/blob/main/AGENTS.md ，检查当前项目的许可和用途，给出匹配的 No Claude 声明或草案、理由与文件预览。保留原许可。先不要改文件或对外提交。
 
-> Read https://github.com/CyberJoy1995/no-claude-project/blob/main/AGENTS.md and assess the current project's license and intended use. Recommend a No Claude notice or draft, show the evidence and preview the change. Preserve the license. Do not write or publish anything yet.
+> Read https://github.com/CyberJoy1995/no-claude/blob/main/AGENTS.md and assess the current project's license and intended use. Recommend a No Claude notice or draft, show the evidence and preview the change. Preserve the license. Do not write or publish anything yet.
 
 |项目用途 · Use|文件 · Route|处理方式 · Outcome|
 |---|---|---|

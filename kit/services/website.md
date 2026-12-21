@@ -1,6 +1,6 @@
 # 网站与内容访问条款 / Website access rider
 
-No Claude Project · website · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · website · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **合同附件 / Contract rider**　须纳入双方接受的合同。仅在网页上张贴不能证明第三方已同意。
 

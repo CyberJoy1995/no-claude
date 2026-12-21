@@ -1,4 +1,4 @@
-# No Claude Project · Tiếng Việt
+# No Claude · Tiếng Việt
 
 <div dir="ltr" lang="vi">
 

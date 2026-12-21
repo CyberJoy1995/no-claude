@@ -1,6 +1,6 @@
 # 仅拒绝训练抓取 / Training crawler only
 
-No Claude Project · training · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · training · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　希望继续出现在 Claude 搜索中的站点。
 

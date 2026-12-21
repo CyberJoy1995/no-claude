@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this version when referring to the No Claude catalogue or tools."
+type: software
+title: "No Claude"
+authors:
+  - name: "No Claude contributors"
+version: "0.1.0-preview.1"
+date-released: 2026-12-21
+repository-code: "https://github.com/CyberJoy1995/no-claude"
+url: "https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1"

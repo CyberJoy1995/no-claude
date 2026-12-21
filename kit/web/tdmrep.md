@@ -1,6 +1,6 @@
 # 文本与数据挖掘权利保留 / TDM Reservation Protocol
 
-No Claude Project · tdmrep · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · tdmrep · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　TDMRep 的 0 或 1 不能单独表达仅排除一家公司的要求。
 

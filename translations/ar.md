@@ -1,4 +1,4 @@
-# No Claude Project · العربية
+# No Claude · العربية
 
 <div dir="rtl" lang="ar">
 

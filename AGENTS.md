@@ -1,4 +1,4 @@
-# No Claude Project
+# No Claude
 
 Scope covers this repository. The project publishes voluntary requests and discussion drafts about Anthropic’s own reuse of work. Developers may use Claude, Claude Code and other tools. A notice leaves existing license terms in place.
 

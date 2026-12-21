@@ -1,4 +1,4 @@
-# No Claude Project · Bahasa Indonesia
+# No Claude · Bahasa Indonesia
 
 <div dir="ltr" lang="id">
 

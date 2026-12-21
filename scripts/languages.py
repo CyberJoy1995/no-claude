@@ -13,6 +13,8 @@ for line in (root / "notices.tsv").read_text(encoding="utf-8").splitlines():
     notices[key] = (aim, request, limit)
 if set(titles) != set(notices):
     raise ValueError("Locale set mismatch")
+standalone = root.parent / "notices"
+standalone.mkdir(exist_ok=True)
 idx = [
     "# Languages · 语言",
     "",
@@ -48,7 +50,7 @@ for code, (lang, h1, h2) in titles.items():
         intro = f"## {context}\n\n{background}\n\n## {appeal}\n\n"
         notice = "## " + heading
         usage = f"\n\n## {use}\n\n{instructions}"
-    (root / (code + ".md")).write_text(f'''# No Claude Project · {lang}
+    (root / (code + ".md")).write_text(f'''# No Claude · {lang}
 
 <div dir="{direction}" lang="{code}">
 
@@ -66,7 +68,17 @@ for code, (lang, h1, h2) in titles.items():
 
 [Anthropic · 2026-12-18](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [MITNC](https://github.com/the-shop/mitnc) · [中文](../README.md) · [English](../README.en.md)
 ''')
-    idx.append(f"- [{lang}]({code}.md)")
+    # One drop-in file per language. Do not include campaign history or logos.
+    body = f"{request}\n\n{limit}"
+    if direction == "rtl":
+        body = f'<div dir="rtl" lang="{code}">\n\n{body}\n\n</div>'
+    (standalone / (code + ".md")).write_text("# No Claude\n\n" + body + "\n", encoding="utf-8")
+    idx.append(f"- [{lang}]({code}.md) · [NO-CLAUDE.md](../notices/{code}.md)")
+(root.parent / "NO-CLAUDE.md").write_text(
+    "# No Claude\n\n" + "\n\n---\n\n".join(
+        "\n\n".join(notices[c][1:]) for c in ("en", "zh-Hans")
+    ) + "\n", encoding="utf-8"
+)
 idx += [
     "",
     "## Translation coverage",

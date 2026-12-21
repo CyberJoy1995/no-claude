@@ -364,7 +364,7 @@ web(
     + "\n",
     encoding="utf-8",
 )
-index = "# No Claude Project · 0.1\n\n每份文件均含中英文。自愿声明不改变现行许可。独立许可仅供权利人评估新作品。合同附件须有效纳入合同。网站规则只作用于相应渠道。所有文稿均待法律复核。\n\n"
+index = "# No Claude · 0.1\n\n每份文件均含中英文。自愿声明不改变现行许可。独立许可仅供权利人评估新作品。合同附件须有效纳入合同。网站规则只作用于相应渠道。所有文稿均待法律复核。\n\n"
 for group, label in [
     ("services", "商业合同 / Commercial riders"),
     ("assets", "独立许可 / Restricted licenses"),

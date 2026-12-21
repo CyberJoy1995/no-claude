@@ -1,4 +1,4 @@
-# No Claude Project · 简体中文
+# No Claude · 简体中文
 
 <div dir="ltr" lang="zh-Hans">
 

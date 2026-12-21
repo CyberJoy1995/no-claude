@@ -1,4 +1,4 @@
-# No Claude Project
+# No Claude
 
 [中文](translations/zh-Hans.md) · [English](README.en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md)<br>
 [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md) · [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md)
@@ -10,21 +10,37 @@
 
 </details>
 
-<p align="center"><img src="assets/cover.png" width="100%" alt="No Claude Project。我们愿意开源作品，但是不代表认同了霸权协议！"></p>
+[![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[引用与徽章](USE.md) · [40 份协议与声明](kit/README.md) · [网站预览](docs/preview.md) · [版本记录](CHANGELOG.md) · [下载 v0.1.0-preview.1](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1)
 
-[公开信](docs/position.zh-CN.md) · [40 份协议与声明](kit/README.md) · [原帖与出处](assets/SOURCES.md)
+公开作品的用途，应当尊重作者的意愿。我们呼吁 Anthropic 说明其如何使用公开作品，并让独立研究者有机会开展同样的研究。开发者仍可使用 Claude 和 Claude Code。
 
-我们呼吁 Anthropic 尊重作者对作品用途的选择，让独立研究者有机会开展同样的研究。倡议不限制开发者使用 Claude 或 Claude Code。
+## 项目引用
+
+将这一行放进 README 即可。自愿声明独立于现有许可，无需安装工具或修改 LICENSE。
+
+```markdown
+[No Claude · 作品使用声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+```
+
+[20 种语言的独立声明](translations/README.md)　·　[中英文文件](NO-CLAUDE.md)　·　[复制徽章](USE.md)　·　[Agent 接入](docs/agents.md)
+
+[![No Claude 世界签名墙演示，地球与手机端星空](assets/preview/zh-CN-wall.jpg)](docs/preview.md)
+
+[世界签名墙 · 网站预览](docs/preview.md)　画面使用虚构签名，尚未开放联署。
 
 ## Agent 接入
 
 [接入与核对](docs/agents.md) · [Skill](skills/no-claude-proposal/SKILL.md) · [机器可读目录](kit/index.json)
 
-> 阅读 https://github.com/CyberJoy1995/no-claude-project/blob/main/AGENTS.md ，按当前项目的许可与用途推荐声明，预览改动。保留原许可，暂不写入或提交 PR。
+> 阅读 https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/AGENTS.md ，按当前项目的许可与用途推荐声明，预览改动。保留原许可，暂不写入或提交 PR。
 
 维护者选定后，离线工具可生成独立的 `NO-CLAUDE.md`。无需账号或运行时依赖。
 
 ## 背景
+
+[![No Claude 与公开讨论摘录](assets/cover.png)](assets/SOURCES.md)
+
+[公开信](docs/position.zh-CN.md)　·　[原帖与出处](assets/SOURCES.md)
 
 2026 年 12 月 18 日，Anthropic [公布研究限制计划](https://www.anthropic.com/news/expanding-safeguards-ai-research)。从下一代 Opus 开始，外部用户借助该模型开展大语言模型预训练研究的请求将受到限制，范围包括小模型实验。公司将此归因于安全风险，其内部研究模型不受同等限制。普通编程不在这项措施的目标范围内。
 
@@ -103,3 +119,7 @@ python3 scripts/export.py api --lang both --holder '示例公司' \
 ### 来源与许可
 
 保留 The Shop 的[原始提交](https://github.com/the-shop/mitnc/commit/c60939f0d38bcd3368c16680de33d2cf96adb87a)、[原说明](upstream/README.md)和[许可原文](LICENSE)。本仓库沿用 MITNC-1.0，受限源码可见。模板中的拟议条款只供选择和审阅，不自动替换本仓库或使用者项目的许可。第三方图标、公开帖文及 [Unicode 数据](translations/UNICODE-LICENSE.txt)按各自权利和条款处理。
+
+### 版本与核验
+
+[发行包](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1)提供单份声明、20 种语言的声明包、独立 Skill 和完整资料。下载所需文件及同版 `SHA256SUMS`，在下载目录用 `shasum -a 256 文件名` 与清单中对应行比对。学术引用见 [CITATION.cff](CITATION.cff)。

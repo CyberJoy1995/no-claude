@@ -1,6 +1,6 @@
 # 网关访问控制 / Gateway access policy
 
-No Claude Project · access · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · access · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　需要主动拒绝已识别的后台爬虫时。
 

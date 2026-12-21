@@ -1,6 +1,6 @@
 # IETF AI 使用偏好草案 / AI Preferences draft
 
-No Claude Project · aipref · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · aipref · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　可选的机器可读补充。语法仍在演进。
 

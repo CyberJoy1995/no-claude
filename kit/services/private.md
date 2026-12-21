@@ -1,6 +1,6 @@
 # 私有仓库与保密交付附件 / Private repository rider
 
-No Claude Project · private · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · private · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **合同附件 / Contract rider**　须纳入双方接受的合同。仅在网页上张贴不能证明第三方已同意。
 

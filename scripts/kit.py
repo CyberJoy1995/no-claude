@@ -23,7 +23,7 @@ def add(group, key, name, en, why, how, zh, english, refs, kind, example=""):
     )
     doc = f"""# {name} / {en}
 
-No Claude Project · {key} · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · {key} · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **{kind}**　{why}
 

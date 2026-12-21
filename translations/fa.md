@@ -1,4 +1,4 @@
-# No Claude Project · فارسی
+# No Claude · فارسی
 
 <div dir="rtl" lang="fa">
 

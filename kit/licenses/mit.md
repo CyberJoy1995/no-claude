@@ -1,6 +1,6 @@
 # MIT 项目声明 / MIT voluntary notice
 
-No Claude Project · mit · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · mit · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **自愿声明 / Nonbinding**　适用于希望保留现行条件、同时公开反对 Anthropic 自用的维护者。它不能阻止现有许可允许的行为。
 

@@ -1,4 +1,4 @@
-# No Claude Project · Русский
+# No Claude · Русский
 
 <div dir="ltr" lang="ru">
 

@@ -1,4 +1,4 @@
-# No Claude Project
+# No Claude
 
 [中文](README.md) · [English](translations/en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md)<br>
 [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md) · [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md)
@@ -10,19 +10,35 @@
 
 </details>
 
-[Open letter](docs/position.en.md) · [40 documents](kit/README.md) · [Sources](assets/SOURCES.md)
+[![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[Use the notice](USE.md) · [40 documents](kit/README.md) · [Website preview](docs/preview.md) · [Changelog](CHANGELOG.md) · [Download v0.1.0-preview.1](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1)
 
-We call on Anthropic to respect how authors want their work used and to give independent researchers access to the same research opportunities. Developers can continue to use Claude and Claude Code.
+We ask Anthropic to explain how it uses public work, respect authors’ choices and give independent researchers access to the same research opportunities. Developers can continue to use Claude and Claude Code.
+
+## Add a notice
+
+Copy this line into your README. The voluntary request leaves your license unchanged and requires no installation.
+
+```markdown
+[No Claude · Voluntary notice](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+```
+
+[20 languages](translations/README.md) · [Bilingual file](NO-CLAUDE.md) · [Copy a badge](USE.md) · [Agent guide](docs/agents.md)
+
+[![No Claude signature wall with desktop globe and mobile night sky](assets/preview/en-wall.jpg)](docs/preview.md)
+
+[World signature wall · Website preview](docs/preview.md)　Fictional signatures from a local demo. Public signing is not open.
 
 ## Agent integration
 
 [Agent guide](docs/agents.md) · [Skill](skills/no-claude-proposal/SKILL.md) · [Machine-readable catalogue](kit/index.json)
 
-> Read https://github.com/CyberJoy1995/no-claude-project/blob/main/AGENTS.md and preview the appropriate notice for this project. Preserve the existing license. Do not write files or submit a PR yet.
+> Read https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/AGENTS.md and preview the appropriate notice for this project. Preserve the existing license. Do not write files or submit a PR yet.
 
 The offline planner can create a separate `NO-CLAUDE.md` after approval. No account or runtime dependency is required.
 
 ## Background
+
+[Open letter](docs/position.en.md) · [Public discussion and sources](assets/SOURCES.md)
 
 On December 18, 2026, Anthropic [announced plans](https://www.anthropic.com/news/expanding-safeguards-ai-research) to block external LLM pretraining research starting with its next Opus, including small experiments. It described safety risks and an exemption for its own internal research models. Ordinary coding is outside the intended scope.
 
@@ -72,3 +88,7 @@ The signature wall is maintained separately. Its source code and participant dat
 The proposal tool is intended for projects under the user's control or projects that invite proposals. Cloning, installing and using the templates triggers no automated submissions.
 
 This repository preserves The Shop's [original text](upstream/README.md) and [MITNC-1.0](LICENSE) terms. It is source-available. Third-party material retains its own terms, including the [Unicode data](translations/UNICODE-LICENSE.txt). No template changes a project's license automatically.
+
+### Version and verification
+
+The [preview release](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1) includes the notice, a 20-language pack, a standalone skill and the full collection. Download the selected file and `SHA256SUMS` from the same release. Compare the output of `shasum -a 256 FILENAME` with the matching entry. See [CITATION.cff](CITATION.cff) for citations.

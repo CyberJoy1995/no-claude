@@ -1,4 +1,4 @@
-# No Claude Project · 繁體中文
+# No Claude · 繁體中文
 
 <div dir="ltr" lang="zh-Hant">
 

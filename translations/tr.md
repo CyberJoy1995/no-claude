@@ -1,4 +1,4 @@
-# No Claude Project · Türkçe
+# No Claude · Türkçe
 
 <div dir="ltr" lang="tr">
 

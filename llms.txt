@@ -1,6 +1,12 @@
-# No Claude Project
+# No Claude
 
 > Voluntary statements and discussion drafts about Anthropic’s collection, retention, training, distillation and evaluation of public work. Individual developers may continue using Claude. No account or runtime dependency is required.
+
+## Reference
+
+- [Bilingual voluntary notice](NO-CLAUDE.md)
+- [Examples and versioned links](USE.md)
+- [Versions](CHANGELOG.md)
 
 ## Adoption
 

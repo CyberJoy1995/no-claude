@@ -1,4 +1,4 @@
-# No Claude Project · 日本語
+# No Claude · 日本語
 
 <div dir="ltr" lang="ja">
 

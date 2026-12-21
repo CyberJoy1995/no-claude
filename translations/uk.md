@@ -1,4 +1,4 @@
-# No Claude Project · Українська
+# No Claude · Українська
 
 <div dir="ltr" lang="uk">
 

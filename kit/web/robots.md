@@ -1,6 +1,6 @@
 # 定向拒绝训练与搜索抓取 / Robots Exclusion Protocol
 
-No Claude Project · robots · 0.1 · 2026-12-21 · 讨论稿 / Draft
+No Claude · robots · 0.1 · 2026-12-21 · 讨论稿 / Draft
 
 **网站实施指引 / Web guidance**　自管网站推荐起点。只限制两种后台代理。
 

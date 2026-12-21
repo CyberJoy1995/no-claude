@@ -1,6 +1,6 @@
 # Let the next researcher use these tools, too
 
-21 December 2026 · No Claude Project · Draft open letter
+21 December 2026 · No Claude · Draft open letter
 
 A researcher shares a few lines of code so someone else can reproduce an experiment. A reader spots an error. Another tries a different approach. Many of us have been on both sides of that exchange. We worry that it could become a one-way street.
 

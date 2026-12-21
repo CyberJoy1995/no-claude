@@ -1,0 +1,20 @@
+name: 文档与工具 · Documents and tools
+description: 反馈条款、链接或离线工具问题 · Report a wording, link or tool issue.
+body:
+  - type: markdown
+    attributes:
+      value: 请勿提交个人资料、签名、私有合同或访问密钥。Omit personal data, signatures, private contracts and credentials.
+  - type: input
+    id: reference
+    attributes:
+      label: 文件与版本 · File and version
+      placeholder: kit/web/training.md · 0.1
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: 问题、预期与依据 · Problem, expected outcome and evidence
+      description: 可附公开来源或最小复现步骤。Include a public source or a minimal example.
+    validations:
+      required: true
