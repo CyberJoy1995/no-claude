@@ -1,0 +1,102 @@
+{
+  "zh-Hans": [
+    "简体中文",
+    "我们愿意开源作品，",
+    "但是不代表认同了霸权协议！"
+  ],
+  "zh-Hant": [
+    "繁體中文",
+    "我們願意開源作品，",
+    "但這不代表我們認同霸權條款！"
+  ],
+  "en": [
+    "English",
+    "We share our work as open source.",
+    "That does not mean we accept one-sided terms."
+  ],
+  "ja": [
+    "日本語",
+    "私たちは作品をオープンソースで公開します。",
+    "一方的な条件に同意したわけではありません。"
+  ],
+  "ko": [
+    "한국어",
+    "우리는 작업물을 오픈 소스로 공개합니다.",
+    "일방적인 조건에 동의한다는 뜻은 아닙니다."
+  ],
+  "de": [
+    "Deutsch",
+    "Wir veröffentlichen unsere Arbeit als Open Source.",
+    "Einseitigen Bedingungen stimmen wir damit nicht zu."
+  ],
+  "fr": [
+    "Français",
+    "Nous publions nos travaux en open source.",
+    "Cela ne vaut pas acceptation de conditions imposées unilatéralement."
+  ],
+  "es": [
+    "Español",
+    "Compartimos nuestro trabajo en código abierto.",
+    "Eso no significa que aceptemos condiciones unilaterales."
+  ],
+  "pt": [
+    "Português",
+    "Publicamos nosso trabalho em código aberto.",
+    "Isso não significa que aceitamos condições unilaterais."
+  ],
+  "it": [
+    "Italiano",
+    "Pubblichiamo il nostro lavoro come open source.",
+    "Questo non significa accettare condizioni unilaterali."
+  ],
+  "ru": [
+    "Русский",
+    "Мы открываем исходный код наших работ.",
+    "Это не означает согласия с односторонними условиями."
+  ],
+  "ar": [
+    "العربية",
+    "ننشر أعمالنا مفتوحة المصدر.",
+    "هذا لا يعني قبولنا لشروط تُفرض من طرف واحد."
+  ],
+  "hi": [
+    "हिन्दी",
+    "हम अपना काम ओपन सोर्स के रूप में साझा करते हैं।",
+    "इसका मतलब यह नहीं कि हम एकतरफ़ा शर्तों से सहमत हैं।"
+  ],
+  "id": [
+    "Bahasa Indonesia",
+    "Kami membagikan karya kami sebagai sumber terbuka.",
+    "Itu tidak berarti kami menyetujui ketentuan sepihak."
+  ],
+  "tr": [
+    "Türkçe",
+    "Çalışmalarımızı açık kaynak olarak yayımlıyoruz.",
+    "Bu, tek taraflı koşulları kabul ettiğimiz anlamına gelmez."
+  ],
+  "vi": [
+    "Tiếng Việt",
+    "Chúng tôi công bố tác phẩm dưới dạng mã nguồn mở.",
+    "Điều đó không có nghĩa là chúng tôi chấp nhận các điều khoản đơn phương."
+  ],
+  "nl": [
+    "Nederlands",
+    "We publiceren ons werk als open source.",
+    "Daarmee stemmen we niet in met eenzijdige voorwaarden."
+  ],
+  "pl": [
+    "Polski",
+    "Udostępniamy naszą pracę jako otwarte oprogramowanie.",
+    "Nie oznacza to zgody na jednostronne warunki."
+  ],
+  "uk": [
+    "Українська",
+    "Ми відкриваємо вихідний код своїх робіт.",
+    "Це не означає згоди з односторонніми умовами."
+  ],
+  "fa": [
+    "فارسی",
+    "ما کار خود را به‌صورت متن‌باز منتشر می‌کنیم.",
+    "این به معنای پذیرش شرایط یک‌طرفه نیست."
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "No Claude Project"
+  short_description: "Review a license and draft one invited proposal"
+  default_prompt: "Use $no-claude-proposal to check the license and prepare a local draft for one repository."
