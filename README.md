@@ -1,4 +1,6 @@
-# No Claude
+[![No Claude · 我们愿意开源作品，也希望研究的机会向所有人开放。](assets/banner-zh.png)](https://noclaude.spacepixel.cn/)
+
+**[世界签名墙](https://noclaude.spacepixel.cn/)**　·　[引用声明](USE.md)　·　[协议库](kit/README.md)　·　[Agent 接入](docs/agents.md)　·　[版本下载](https://github.com/CyberJoy1995/no-claude/releases)
 
 [中文](translations/zh-Hans.md) · [English](README.en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md)<br>
 [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md) · [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md)
@@ -10,8 +12,6 @@
 
 </details>
 
-[![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[引用与徽章](USE.md) · [40 份协议与声明](kit/README.md) · [网站预览](docs/preview.md) · [版本记录](CHANGELOG.md) · [下载 v0.1.0-preview.1](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1)
-
 公开作品的用途，应当尊重作者的意愿。我们呼吁 Anthropic 说明其如何使用公开作品，并让独立研究者有机会开展同样的研究。开发者仍可使用 Claude 和 Claude Code。
 
 ## 项目引用
@@ -22,11 +22,9 @@
 [No Claude · 作品使用声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
 ```
 
-[20 种语言的独立声明](translations/README.md)　·　[中英文文件](NO-CLAUDE.md)　·　[复制徽章](USE.md)　·　[Agent 接入](docs/agents.md)
+[![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[20 种语言的独立声明](translations/README.md)　·　[中英文文件](NO-CLAUDE.md)　·　[复制徽章](USE.md)　·　[Agent 接入](docs/agents.md)
 
-[![No Claude 世界签名墙演示，地球与手机端星空](assets/preview/zh-CN-wall.jpg)](docs/preview.md)
-
-[世界签名墙 · 网站预览](docs/preview.md)　画面使用虚构签名，尚未开放联署。
+[![世界签名墙 · 默认地图](assets/preview/zh-CN-default.jpg)](https://noclaude.spacepixel.cn/)
 
 ## Agent 接入
 
@@ -38,9 +36,7 @@
 
 ## 背景
 
-[![No Claude 与公开讨论摘录](assets/cover.png)](assets/SOURCES.md)
-
-[公开信](docs/position.zh-CN.md)　·　[原帖与出处](assets/SOURCES.md)
+[公开信](docs/position.zh-CN.md)　·　[原帖与出处](assets/SOURCES.md)　·　[原版封面](assets/cover.png)
 
 2026 年 12 月 18 日，Anthropic [公布研究限制计划](https://www.anthropic.com/news/expanding-safeguards-ai-research)。从下一代 Opus 开始，外部用户借助该模型开展大语言模型预训练研究的请求将受到限制，范围包括小模型实验。公司将此归因于安全风险，其内部研究模型不受同等限制。普通编程不在这项措施的目标范围内。
 

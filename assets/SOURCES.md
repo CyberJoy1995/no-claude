@@ -1,6 +1,6 @@
 # 封面资料 · 2026-12-21
 
-以下为相关公开讨论。通过 X 的公开嵌入页面截取，封面只显示上半部。时间、互动数字和头像可能变化。请按链接阅读完整上下文。
+中英文宣传图及[原版封面](cover.png)选用了以下公开讨论。通过 X 的公开嵌入页面截取，封面只显示上半部。时间、互动数字和头像可能变化。请按链接阅读完整上下文。
 
 - [@ylecun](https://x.com/ylecun/status/2134295429923676256) · 提出停用 Claude 的倡议
 - [@NVIDIAAI](https://x.com/NVIDIAAI/status/2134458337437864235) · 质疑限制研究的做法，原帖未点名 Anthropic
@@ -17,6 +17,6 @@
 
 ## 网站预览 · Website preview
 
-[预览图](../docs/preview.md)取自 No Claude 本机演示环境。地图、人数和名片展示采用虚构样本。签名工作台中的行星图案是专为演示绘制的测试笔迹。第三方图形沿用各自许可。
+[默认地图](../docs/preview.md)截自正式网站首次开放时的中英文首页。两侧帖文摘录展示的是公开讨论，不能据此推断作者已签名或认可本项目。
 
-Screenshots show a local demo and fictional entries. Geographic outlines use [Natural Earth](https://www.naturalearthdata.com/), with location attribution to [DB-IP](https://db-ip.com/). Credits include [flag-icons](preview/credits/flag-icons-LICENSE.txt), [Lucide](preview/credits/Lucide-LICENSE.txt), [Caveat](preview/credits/Caveat-LICENSE.txt) and [Simple Icons](SIMPLE-ICONS-LICENSE.md). The public posts in the library screenshot are linked above.
+The default maps show the public site at launch. The posts in the banners document the public discussion. They do not imply endorsement or participation. Geographic outlines use [Natural Earth](https://www.naturalearthdata.com/), with location attribution to [DB-IP](https://db-ip.com/). Credits include [flag-icons](preview/credits/flag-icons-LICENSE.txt), [Lucide](preview/credits/Lucide-LICENSE.txt), [Caveat](preview/credits/Caveat-LICENSE.txt) and [Simple Icons](SIMPLE-ICONS-LICENSE.md).

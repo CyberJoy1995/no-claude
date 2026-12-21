@@ -1,44 +1,15 @@
 # No Claude · 世界签名墙
 
-[项目](../README.md)　·　[English](../README.en.md)　·　[引用声明 / Use the notice](../USE.md)　·　[版本 / Releases](https://github.com/CyberJoy1995/no-claude/releases)
+[访问网站 · Website](https://noclaude.spacepixel.cn/)　·　[在线协议库 · Library](https://noclaude.spacepixel.cn/library/)　·　[项目引用 · Use the notice](../USE.md)
 
-**网站预览**　预定域名为 `noclaude.spacepixel.cn`，尚未开放签名。以下画面来自本地演示，198 条示例均为虚构，不计入实际支持人数。网站源码及用户数据独立维护。
+[![No Claude · 世界签名墙](../assets/preview/zh-CN-default.jpg)](https://noclaude.spacepixel.cn/)
 
-**Website preview**　Public signing is not open. The 198 entries below are fictional examples from a local demonstration. Website code and participant data are kept separate from this repository.
+[English screenshot](../assets/preview/en-default.jpg)
 
-[![No Claude · Desktop globe and mobile night sky](../assets/preview/en-wall.jpg)](../assets/preview/en-wall.jpg)
+签名墙已开放。签名、地区和填写的名片信息会公开展示。地区由网络地址估算，地图不显示精确位置。每个 IP 限签一次，同一网络出口的访客可能共享一次签名机会。请保留原浏览器的本站数据，以便编辑或撤回。
 
-## 世界地图 · World map
+The wall is open. Your signature, approximate region and optional profile are public. The map shows regions derived from network addresses. One signature is allowed per IP address, including shared connections. Keep this site's data in the original browser to edit or withdraw your signature.
 
-点击国旗或地区浏览签名。放大地图时，更多地区的标记会逐渐出现。
+网站界面提供 141 种语言。公开仓库收录 [20 种语言的声明](../translations/README.md)和 [40 份中英文讨论稿](../kit/README.md)。网站源码和用户数据独立维护。
 
-Select a flag or region to see signatures. Zoom in to reveal nearby regions.
-
-[![世界地图与签名 · Simulated world map](../assets/preview/zh-CN-map.jpg)](../assets/preview/zh-CN-map.jpg)
-
-[English screenshot](../assets/preview/en-map.jpg) · [中文版](../assets/preview/zh-CN-map.jpg)
-
-## 地球与星空 · Globe and night sky
-
-缩小到全图后继续拉远，地图逐渐弯成地球。拖动可调整方向。继续缩小，地球隐入星空。
-
-Zoom out past the map to see the globe. Drag to rotate it, then zoom out further to reach the stars.
-
-[![地球 · Rotating globe](../assets/preview/zh-CN-globe.jpg)](../assets/preview/zh-CN-globe.jpg)
-
-[![宇宙浩瀚。即使没有 Claude，人类依然会探索星辰大海。](../assets/preview/zh-CN-space.jpg)](../assets/preview/zh-CN-space.jpg)
-
-[Globe](../assets/preview/en-globe.jpg) · [Night sky](../assets/preview/en-space.jpg)
-
-## 手机端 · Mobile
-
-| 世界地图 | 签名工作台 | 协议库 | 星空 |
-| --- | --- | --- | --- |
-| [![手机地图](../assets/preview/zh-CN-mobile.jpg)](../assets/preview/zh-CN-mobile.jpg) | [![手绘行星](../assets/preview/zh-CN-studio.jpg)](../assets/preview/zh-CN-studio.jpg) | [![协议库](../assets/preview/zh-CN-library.jpg)](../assets/preview/zh-CN-library.jpg) | [![星空](../assets/preview/zh-CN-cosmos.jpg)](../assets/preview/zh-CN-cosmos.jpg) |
-| [World map](../assets/preview/en-mobile.jpg) | [Drawing tools](../assets/preview/en-studio.jpg) | [Library](../assets/preview/en-library.jpg) | [Night sky](../assets/preview/en-cosmos.jpg) |
-
-网站界面有 141 个语言选项。仓库提供 [20 种语言的自愿声明](../translations/README.md)，[40 份条款与说明](../kit/README.md)均为中英对照讨论稿。
-
-The interface has 141 language options. The repository provides voluntary notices in 20 languages and 40 Chinese–English discussion drafts. [Credits](../assets/SOURCES.md)
-
-[分享封面 · Social preview](../assets/preview/social.jpg)
+The site has 141 interface languages. The repository contains notices in 20 languages and 40 bilingual discussion drafts. Website code and participant data are kept separate. [Credits](../assets/SOURCES.md)

@@ -1,4 +1,6 @@
-# No Claude
+[![No Claude · We share our work openly. Research should be open to everyone.](assets/banner-en.png)](https://noclaude.spacepixel.cn/)
+
+**[World signature wall](https://noclaude.spacepixel.cn/)**　·　[Use the notice](USE.md)　·　[Catalogue](kit/README.md)　·　[Agent guide](docs/agents.md)　·　[Releases](https://github.com/CyberJoy1995/no-claude/releases)
 
 [中文](README.md) · [English](translations/en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md)<br>
 [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md) · [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md)
@@ -10,8 +12,6 @@
 
 </details>
 
-[![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[Use the notice](USE.md) · [40 documents](kit/README.md) · [Website preview](docs/preview.md) · [Changelog](CHANGELOG.md) · [Download v0.1.0-preview.1](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1)
-
 We ask Anthropic to explain how it uses public work, respect authors’ choices and give independent researchers access to the same research opportunities. Developers can continue to use Claude and Claude Code.
 
 ## Add a notice
@@ -22,11 +22,9 @@ Copy this line into your README. The voluntary request leaves your license uncha
 [No Claude · Voluntary notice](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
 ```
 
-[20 languages](translations/README.md) · [Bilingual file](NO-CLAUDE.md) · [Copy a badge](USE.md) · [Agent guide](docs/agents.md)
+[![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[20 languages](translations/README.md) · [Bilingual file](NO-CLAUDE.md) · [Copy a badge](USE.md) · [Agent guide](docs/agents.md)
 
-[![No Claude signature wall with desktop globe and mobile night sky](assets/preview/en-wall.jpg)](docs/preview.md)
-
-[World signature wall · Website preview](docs/preview.md)　Fictional signatures from a local demo. Public signing is not open.
+[![World signature wall · Map](assets/preview/en-default.jpg)](https://noclaude.spacepixel.cn/)
 
 ## Agent integration
 
@@ -52,7 +50,7 @@ We call on Anthropic to publish the scope of research restrictions, provide a pr
 
 Developers may use Claude and Claude Code to process material they are authorized to use. The proposed terms address the provider’s collection, retention and reuse of that material for its own purposes. Existing confidentiality, privacy and third-party obligations remain in effect.
 
-The campaign statement is available in [20 languages](translations/README.md). The license and contract drafts are in Chinese and English.
+The campaign statement is available in [![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[20 languages](translations/README.md). The license and contract drafts are in Chinese and English.
 
 ## Documents
 
