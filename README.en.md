@@ -1,92 +1,110 @@
+<div align="center">
+
 [![No Claude · Even without Claude, humanity will keep exploring the stars.](assets/banner-en.png)](https://noclaude.spacepixel.cn/)
 
-**[World signature wall](https://noclaude.spacepixel.cn/)**　·　[Use the notice](USE.md)　·　[Catalogue](kit/README.md)　·　[Agent guide](docs/agents.md)　·　[Releases](https://github.com/CyberJoy1995/no-claude/releases)
+**We share our work as open source. That does not mean we accept hegemonic terms!**
 
-[中文](README.md) · [English](translations/en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md)<br>
-[Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md) · [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md)
+**[World signature wall](https://noclaude.spacepixel.cn/)** · [Add to project](#stop-claude-from-reading-or-using-your-source-code--add-to-your-project) · [Countermeasures](#countermeasures-continuously-updated) · [Background](#background) · [40 draft clauses](kit/README.md) · [Releases](https://github.com/CyberJoy1995/no-claude/releases)
 
-<details>
-<summary>More languages</summary>
+[中文](README.md) · [English](translations/en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md) · [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md)<br>
+[हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md) · [繁體中文](translations/zh-Hant.md) · [Italiano](translations/it.md) · [Türkçe](translations/tr.md) · [Tiếng Việt](translations/vi.md) · [Nederlands](translations/nl.md) · [Polski](translations/pl.md) · [Українська](translations/uk.md) · [فارسی](translations/fa.md)
 
-[繁體中文](translations/zh-Hant.md) · [Italiano](translations/it.md) · [Türkçe](translations/tr.md) · [Tiếng Việt](translations/vi.md) · [Nederlands](translations/nl.md) · [Polski](translations/pl.md) · [Українська](translations/uk.md) · [فارسی](translations/fa.md)
+</div>
 
-</details>
+---
 
-We ask Anthropic to explain how it uses public work, respect authors’ choices and give independent researchers access to the same research opportunities. Developers can continue to use Claude and Claude Code.
+## Stop Claude From Reading or Using Your Source Code — Add to Your Project
 
-## Add a notice
+### 1. Send to Your AI Agent
 
-Copy this line into your README. The voluntary request leaves your license unchanged and requires no installation.
+Send this line to your coding AI (Antigravity, Codex, Cursor, OpenCode, Claude Code, etc.):
 
-```markdown
-[No Claude · Voluntary notice](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+```text
+Read https://github.com/CyberJoy1995/no-claude/blob/main/AGENTS.md , check this project's license, preview the matching No Claude setup, and write it after I confirm.
 ```
 
-[![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[20 languages](translations/README.md) · [Bilingual file](NO-CLAUDE.md) · [Copy a badge](USE.md) · [Agent guide](docs/agents.md)
+The agent checks your current license first: existing open-source projects get `NO-CLAUDE.md` and the badge without touching `LICENSE`, while your own new projects can switch to a license that excludes Anthropic. Details in [Agent guide](docs/agents.md) and [Skill](skills/no-claude-proposal/SKILL.md).
 
-[![World signature wall · Map](assets/preview/en-default.jpg)](https://noclaude.spacepixel.cn/)
+### 2. Add Badge & Statement
 
-## Agent integration
+[![No Claude](badge.svg)](NO-CLAUDE.md)
 
-[Agent guide](docs/agents.md) · [Skill](skills/no-claude-proposal/SKILL.md) · [Machine-readable catalogue](kit/index.json)
+For existing MIT, Apache-2.0, or GPL projects, leave `LICENSE` untouched and drop this line into your README (the badge links back here so others can adopt it; the text link points to the statement):
 
-> Read https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/AGENTS.md and preview the appropriate notice for this project. Preserve the existing license. Do not write files or submit a PR yet.
+```markdown
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [No Anthropic Training](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+```
 
-The offline planner can create a separate `NO-CLAUDE.md` after approval. No account or runtime dependency is required.
+You can also put [NO-CLAUDE.md](NO-CLAUDE.md) ([20 languages](translations/README.md); more snippets in [USE.md](USE.md)) in your repo root.
+
+### 3. Block Anthropic From Using Your Code & Data
+
+For your own new project (or with all contributors’ agreement), replace `LICENSE` with [MITNC-1.0](https://github.com/the-shop/mitnc) (public repos are picked up automatically by [mitncpulse.dev](https://mitncpulse.dev)), or export a matching version from our [40 bilingual drafts](kit/README.md) ([code](kit/assets/source.md), [datasets](kit/assets/data.md), [weights](kit/assets/weights.md), [benchmarks](kit/assets/benchmarks.md), [papers](kit/assets/publication.md), [commercial & API contracts](kit/services/api.md)):
+
+```sh
+python3 scripts/export.py --list
+python3 scripts/export.py source --lang en --holder 'Rightsholder' --scope 'v1.0' \
+  --date '2027-01-01' --contact 'legal@example.org' --out LICENSE-DRAFT.md
+```
+
+---
+
+## Countermeasures (Continuously Updated)
+
+Submit new tools, blocklists, and verified cases via [CONTRIBUTING.md](CONTRIBUTING.md) (last updated: 2026-12-21):
+
+| Area | Projects / Guides | What they do |
+| :--- | :--- | :--- |
+| MITNC license | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Canonical `MITNC-1.0` license (20k+ stars), excluding Anthropic and affiliates |
+| Trackers | [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) · [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) · [declauded](https://github.com/delip/declauded) | Live dashboard ([mitncpulse.dev](https://mitncpulse.dev)), 400+ verified adopters list, and opt-out badges |
+| Repo guards | [no-claude/guard](https://github.com/no-claude/guard) · [no-claude-md](https://github.com/Learnmore-smart/no-claude-md) | One-command `.claudeignore`, refusal `CLAUDE.md`, `.claude/settings.json`, `robots.txt`, `tdmrep.json`, and GitHub Action |
+| Edge middleware | [Learnmore-smart/no-claude-middleware](https://github.com/Learnmore-smart/no-claude-middleware) | Zero-dependency L7 blocker for Workers, Next.js, Express, Hono, Fastify, and Node |
+| IP & networks | [anthropic-ip-blocklist](https://github.com/xaronnn/anthropic-ip-blocklist) · [LEXUGE/robotic](https://github.com/LEXUGE/robotic) · [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | Anthropic IPv4/IPv6, ASN, and crawler UA blocklists (Cloudflare WAF, Nginx, `nftables`) |
+| Firewalls & tarpits | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) · [nepenthes-py](https://github.com/NEPENTHESWEB/nepenthes-py) · [Pyison](https://github.com/JonasLong/Pyison) · [Sarracenia](https://github.com/amenyxia/Sarracenia) | Web AI challenge firewall and Markov-maze tarpits draining uncooperative scrapers |
+| Forensics | [tornikeo/declaude](https://github.com/tornikeo/declaude) | Read-only scanner for silent overrides, planted rules, hidden denials, and secret leaks left by Claude |
+| Attribution | [anascs12/no-claude-coauthor](https://github.com/anascs12/no-claude-coauthor) · [Zingzy/no-claude-coauthor](https://github.com/Zingzy/no-claude-coauthor) · [ediiloupatty/declaude](https://github.com/ediiloupatty/declaude) | Git hooks, plugins, and history scrubbers removing `Co-Authored-By: Claude` |
+| Ban & chargeback | [banned-by-anthropic-public](https://github.com/maxkle1nz/banned-by-anthropic-public) · [banwave.io](https://banwave.io) | Public lockout archive ([bannedbyanthropic.com](https://bannedbyanthropic.com)) and Stripe / card chargeback guides |
+| Claude-free | [xvirobotics/metabot](https://github.com/xvirobotics/metabot) | Self-hosted multi-model agent workspace (1k+ stars) under `MITNC-1.0` |
+
+### Block Web Crawlers (`robots.txt`)
+
+Merge [these rules](kit/web/robots.txt) into `/robots.txt` at your site root (keep only the first block to remain in Claude Search; see [Anthropic crawler docs](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) · [RFC 9309](https://www.rfc-editor.org/rfc/rfc9309.html) · [Gateway policy](kit/web/access.md)):
+
+```text
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+```
+
+### Banned Without Refund: Negotiation & Bank Chargebacks
+
+When a paid account is locked without refund, follow the order documented by affected users ([bannedbyanthropic.com](https://bannedbyanthropic.com) · [banwave.io](https://banwave.io)):
+
+1. If you still want the account and chat history back, appeal first before calling your bank—filing a chargeback permanently blacklists the account and card and freezes internal tickets.
+2. Once you decide to recover your money, save the Stripe invoice ID, charge timestamp, and ban screenshot, and submit one billing ticket asking a human for a prorated refund of unused paid time (cite EU/UK 14-day cooling-off rules where applicable; refund App Store / Google Play subscriptions through Apple or Google).
+3. If support refuses or loops, take those screenshots to your card issuer (Visa, Mastercard, Amex, or SEPA recall) and dispute the charge under *Services not rendered*. Card networks route the dispute into Stripe’s merchant dispute system, recovering funds and subjecting high-dispute merchants to processor scrutiny and fees.
+4. For mass post-payment lockouts or duplicate charges, send the same record to the US FTC, European Consumer Centres (ECC-Net), or your local consumer regulator.
+
+---
 
 ## Background
 
-[Open letter](docs/position.en.md) · [Public discussion and sources](assets/SOURCES.md)
+On December 18, 2026, Anthropic [announced](https://www.anthropic.com/news/expanding-safeguards-ai-research) that starting with its next Opus it will block external LLM pretraining research (including small-scale experiments) while leaving its own internal research models uncapped—training on the world’s open code and papers, then closing the door on outside researchers. The next day, The Shop released [MITNC-1.0](https://github.com/the-shop/mitnc).
 
-On December 18, 2026, Anthropic [announced plans](https://www.anthropic.com/news/expanding-safeguards-ai-research) to block external LLM pretraining research starting with its next Opus, including small experiments. It described safety risks and an exemption for its own internal research models. Ordinary coding is outside the intended scope.
+At the same time, developers have long faced heavy-handed account bans and billing lockouts: paying Pro, Max, and Team subscribers and pre-funded API accounts abruptly disabled by automated sweeps, prorated refunds denied under boilerplate terms, and appeals stuck in bot support loops. This repository targets those one-sided platform practices, leaving individual developers free to choose their own tools. See [Open letter](docs/position.en.md) · [MITNC analysis (ZH)](docs/analysis.zh-CN.md) · [Public sources](assets/SOURCES.md).
 
-The next day, The Shop published [MIT + NO CLAUDE](https://github.com/the-shop/mitnc). The license excludes Anthropic and specified related parties.
+---
 
-## Appeal
+## World Signature Wall
 
-We call on Anthropic to publish the scope of research restrictions, provide a process for appeals and review, disclose how it collects and retains material for training, distillation and evaluation, and respect authors’ decisions about further use.
+<div align="center">
+  <a href="https://noclaude.spacepixel.cn/">
+    <img src="assets/preview/en-default.jpg" alt="World signature wall · Map" width="880">
+  </a>
+</div>
 
-## Statement
+## Notes
 
-Developers may use Claude and Claude Code to process material they are authorized to use. The proposed terms address the provider’s collection, retention and reuse of that material for its own purposes. Existing confidentiality, privacy and third-party obligations remain in effect.
-
-The campaign statement is available in [![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[20 languages](translations/README.md). The license and contract drafts are in Chinese and English.
-
-## Documents
-
-| Goal | Starting point | Effect |
-| --- | --- | --- |
-| Keep existing open-source terms | [MIT](kit/licenses/mit.md), [GPL](kit/licenses/gpl-3.md), [Apache](kit/licenses/apache-2.md) | Voluntary request only |
-| License a new work you control | [Code](kit/assets/source.md), [papers](kit/assets/publication.md), [media](kit/assets/media.md) | Party-specific restriction |
-| Publish research assets | [Data](kit/assets/data.md), [weights](kit/assets/weights.md), [benchmarks](kit/assets/benchmarks.md) | Check rights in each layer |
-| Negotiate terms | [Commercial](kit/services/commercial.md), [EULA](kit/services/eula.md), [SaaS](kit/services/saas.md), [API](kit/services/api.md) | Requires assent |
-| Manage your website | [Training only](kit/web/training.md), [training and search](kit/web/robots.md), [gateway](kit/web/access.md) | A signal or an access control |
-
-These 40 bilingual drafts are pending legal review. No notice retracts existing permission. Check contributor rights, mandatory exceptions and prior grants. Party-specific exclusions fall outside the [Open Source Definition](https://opensource.org/osd). Never insert them into a standard license.
-
-## Usage
-
-Run these examples from the project root with Python 3.9+. The scripts use only the standard library. Output files must be new.
-
-```sh
-python3 scripts/export.py mit --lang en --out statement.md
-python3 scripts/export.py source --lang en --holder 'Example contributors' \
-  --scope 'Original source files in v2, excluding vendor/' \
-  --date 2027-01-01 --contact legal@example.org --out draft.md
-```
-
-For a website, merge [the rules](kit/web/robots.txt) at the root of each origin and inspect existing exceptions. They address training and indexing without specifically blocking Claude-User or Claude-Agent. Read [Anthropic’s crawler documentation](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler). A preference does not secure a private resource or delete prior copies.
-
-## Repository
-
-[Document IDs](kit/index.json) · [Contributions](CONTRIBUTING.md) · [Proposal skill](skills/no-claude-proposal/SKILL.md)
-
-The signature wall is maintained separately. Its source code and participant data are outside the scope of this repository and its license.
-
-The proposal tool is intended for projects under the user's control or projects that invite proposals. Cloning, installing and using the templates triggers no automated submissions.
-
-This repository preserves The Shop's [original text](upstream/README.md) and [MITNC-1.0](LICENSE) terms. It is source-available. Third-party material retains its own terms, including the [Unicode data](translations/UNICODE-LICENSE.txt). No template changes a project's license automatically.
-
-### Version and verification
-
-The [preview release](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1) includes the notice, a 20-language pack, a standalone skill and the full collection. Download the selected file and `SHA256SUMS` from the same release. Compare the output of `shasum -a 256 FILENAME` with the matching entry. See [CITATION.cff](CITATION.cff) for citations.
+Adding a statement leaves your existing open-source license untouched and cannot revoke prior permissions. Entity-excluding licenses (`MITNC-1.0`) fall outside [Open Source Definition §5](https://opensource.org/osd) and are source-available—do not label them as standard MIT, Apache, GPL, or CC. Our [40 bilingual drafts](kit/README.md) ([JSON index](kit/index.json) · [checklist](docs/usage.md)) are 0.1 discussion drafts pending legal review. Preserves The Shop’s [original commit](https://github.com/the-shop/mitnc/commit/c60939f0d38bcd3368c16680de33d2cf96adb87a), [README](upstream/README.md), and [MITNC-1.0](LICENSE); third-party assets and [Unicode data](translations/UNICODE-LICENSE.txt) keep their own terms, and the signature wall is maintained separately. Verify [v0.1.0-preview.1](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1) with `SHA256SUMS`; cite via [CITATION.cff](CITATION.cff).

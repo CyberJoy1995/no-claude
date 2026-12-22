@@ -85,8 +85,11 @@ for row in (base / "translations/notices.tsv").read_text(encoding="utf-8").split
 ET.parse(base / "badge.svg")
 for filename in ["README.md", "README.en.md"]:
     page = (base / filename).read_text(encoding="utf-8")
-    top, extra = page.split("<details>", 1)
-    menu = top + extra.split("</details>", 1)[0]
+    if "<details>" in page:
+        top, extra = page.split("<details>", 1)
+        menu = top + extra.split("</details>", 1)[0]
+    else:
+        top = menu = page
     for code in locales:
         url = {"zh-Hans": "README.md", "en": "README.en.md"}.get(code)
         if not url or url == filename:

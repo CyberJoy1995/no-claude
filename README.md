@@ -1,84 +1,74 @@
+<div align="center">
+
 [![No Claude · 即使没有 Claude，人类依然会探索星辰大海。](assets/banner-zh.png)](https://noclaude.spacepixel.cn/)
 
-**[世界签名墙](https://noclaude.spacepixel.cn/)**　·　[引用声明](USE.md)　·　[协议库](kit/README.md)　·　[Agent 接入](docs/agents.md)　·　[版本下载](https://github.com/CyberJoy1995/no-claude/releases)
+**我们愿意开源作品，但是不代表认同了霸权协议！**
 
-[中文](translations/zh-Hans.md) · [English](README.en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md)<br>
-[Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md) · [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md)
+**[世界签名墙](https://noclaude.spacepixel.cn/)** · [添加协议](#禁止-claude-阅读使用你的源代码将协议添加到你的项目) · [反制措施](#反制措施持续更新) · [背景](#背景) · [40 份协议库](kit/README.md) · [发行版本](https://github.com/CyberJoy1995/no-claude/releases)
 
-<details>
-<summary>其他语言 · More languages</summary>
+[中文](translations/zh-Hans.md) · [English](README.en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md) · [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md)<br>
+[हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md) · [繁體中文](translations/zh-Hant.md) · [Italiano](translations/it.md) · [Türkçe](translations/tr.md) · [Tiếng Việt](translations/vi.md) · [Nederlands](translations/nl.md) · [Polski](translations/pl.md) · [Українська](translations/uk.md) · [فارسی](translations/fa.md)
 
-[繁體中文](translations/zh-Hant.md) · [Italiano](translations/it.md) · [Türkçe](translations/tr.md) · [Tiếng Việt](translations/vi.md) · [Nederlands](translations/nl.md) · [Polski](translations/pl.md) · [Українська](translations/uk.md) · [فارسی](translations/fa.md)
+</div>
 
-</details>
+---
 
-公开作品的用途，应当尊重作者的意愿。我们呼吁 Anthropic 说明其如何使用公开作品，并让独立研究者有机会开展同样的研究。开发者仍可使用 Claude 和 Claude Code。
+## 禁止 Claude 阅读使用你的源代码，将协议添加到你的项目
 
-## 项目引用
+### 1. 发给 AI 自动接入
 
-将这一行放进 README 即可。自愿声明独立于现有许可，无需安装工具或修改 LICENSE。
+把这句话发给你的编码 AI（Antigravity、Codex、Cursor、OpenCode、Claude Code 等）：
 
-```markdown
-[No Claude · 作品使用声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+```text
+阅读 https://github.com/CyberJoy1995/no-claude/blob/main/AGENTS.md ，按我当前项目的许可证给出 No Claude 接入预览，经我确认后写入。
 ```
 
-[![No Claude · Notice](badge.svg)](NO-CLAUDE.md)　[20 种语言的独立声明](translations/README.md)　·　[中英文文件](NO-CLAUDE.md)　·　[复制徽章](USE.md)　·　[Agent 接入](docs/agents.md)
+AI 会先看项目现有的协议：已有开源项目默认只加 `NO-CLAUDE.md` 和徽章，不动原来的 `LICENSE`；你自己的新项目，才会按要求换成禁止 Anthropic 的协议。详见 [Agent 说明](docs/agents.md) 与 [Skill](skills/no-claude-proposal/SKILL.md)。
 
-[![世界签名墙 · 默认地图](assets/preview/zh-CN-default.jpg)](https://noclaude.spacepixel.cn/)
+### 2. 添加徽章与声明
 
-## Agent 接入
+[![No Claude](badge.svg)](NO-CLAUDE.md)
 
-[接入与核对](docs/agents.md) · [Skill](skills/no-claude-proposal/SKILL.md) · [机器可读目录](kit/index.json)
+适合已经在用 MIT、Apache-2.0、GPL 的项目，不改动原来的 `LICENSE`。把这一行放进 README 就行（徽章链回本仓库方便其他人跟着接入，文字链向声明正文）：
 
-> 阅读 https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/AGENTS.md ，按当前项目的许可与用途推荐声明，预览改动。保留原许可，暂不写入或提交 PR。
+```markdown
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+```
 
-维护者选定后，离线工具可生成独立的 `NO-CLAUDE.md`。无需账号或运行时依赖。
+也可以把 [NO-CLAUDE.md](NO-CLAUDE.md)（有 [20 种语言](translations/README.md)，更多写法见 [USE.md](USE.md)）直接放到项目根目录。
 
-## 背景
+### 3. 禁止 Anthropic 使用你的代码与数据
 
-[公开信](docs/position.zh-CN.md)　·　[原帖与出处](assets/SOURCES.md)　·　[原版封面](assets/cover.png)
+如果是你自己的新项目（或所有贡献者都同意），直接把仓库里的 `LICENSE` 换成 [MITNC-1.0](https://github.com/the-shop/mitnc)（公开仓库会被 [mitncpulse.dev](https://mitncpulse.dev) 自动收录）；也可以从本仓库的 [40 份中英文协议草稿](kit/README.md) 里按类型导出（[源码](kit/assets/source.md)、[数据集](kit/assets/data.md)、[模型权重](kit/assets/weights.md)、[评测题库](kit/assets/benchmarks.md)、[论文](kit/assets/publication.md)、[商业与 API 合同](kit/services/api.md)）：
 
-2026 年 12 月 18 日，Anthropic [公布研究限制计划](https://www.anthropic.com/news/expanding-safeguards-ai-research)。从下一代 Opus 开始，外部用户借助该模型开展大语言模型预训练研究的请求将受到限制，范围包括小模型实验。公司将此归因于安全风险，其内部研究模型不受同等限制。普通编程不在这项措施的目标范围内。
+```sh
+python3 scripts/export.py --list
+python3 scripts/export.py source --lang both --holder '权利人' --scope 'v1.0' \
+  --date '2027-01-01' --contact 'legal@example.org' --out LICENSE-DRAFT.md
+```
 
-12 月 19 日，The Shop 发布 [MIT + NO CLAUDE](https://github.com/the-shop/mitnc)，将 Anthropic 及特定关联方排除在授权范围之外。本项目据此整理了适用于代码、研究成果、创作内容、商业服务和网站采集的独立文件。
+---
 
-## 倡议
+## 反制措施（持续更新）
 
-- **研究机会**　公开研究限制的适用范围、申诉渠道和复审机制，为独立研究者提供申请使用相关能力的途径。
-- **作品使用**　说明作品的来源、用途和留存期限，分别披露训练、蒸馏和评测的使用方式。
-- **授权范围**　尊重权利人对后续使用的选择，提供查询、拒绝和删除的渠道。
+欢迎提交新的反制工具、拦截规则与维权案例（见 [参与指南](CONTRIBUTING.md)，最近更新：2026-12-21）：
 
-[公开信](docs/position.zh-CN.md)　·　[MITNC 条款分析](docs/analysis.zh-CN.md)
+| 方向 | 项目 / 方案 | 说明 |
+| :--- | :--- | :--- |
+| MITNC 协议 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | `MITNC-1.0` 原仓库（20k+ Stars），把 Anthropic 及关联方排除在外的类 MIT 协议 |
+| 采用追踪 | [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) · [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) · [declauded](https://github.com/delip/declauded) | 实时看板（[mitncpulse.dev](https://mitncpulse.dev)）、400+ 采用项目核验目录与禁用表态徽章 |
+| 仓库禁读防线 | [no-claude/guard](https://github.com/no-claude/guard) · [no-claude-md](https://github.com/Learnmore-smart/no-claude-md) | 一键写入 `.claudeignore`、拒绝式 `CLAUDE.md`、`.claude/settings.json`、`robots.txt`、`tdmrep.json` 与 GitHub Action |
+| 边缘网关拦截 | [Learnmore-smart/no-claude-middleware](https://github.com/Learnmore-smart/no-claude-middleware) | 零依赖 L7 中间件，在 Workers、Next.js、Express、Hono、Fastify、Node 拦截爬虫与 `Claude-Agent` |
+| IP 与网段封禁 | [anthropic-ip-blocklist](https://github.com/xaronnn/anthropic-ip-blocklist) · [LEXUGE/robotic](https://github.com/LEXUGE/robotic) · [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | Anthropic IPv4/IPv6、来源网段与 AI 爬虫 UA 清单（附 Cloudflare WAF / Nginx / `nftables` 配置） |
+| 防火墙与蜜罐 | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) · [nepenthes-py](https://github.com/NEPENTHESWEB/nepenthes-py) · [Pyison](https://github.com/JonasLong/Pyison) · [Sarracenia](https://github.com/amenyxia/Sarracenia) | Web AI 请求校验防火墙，以及把无视规则的爬虫困在无限假页面迷宫中的反 AI 蜜罐（Tarpit） |
+| 仓库取证扫描 | [tornikeo/declaude](https://github.com/tornikeo/declaude) | 只读扫描器，排查仓库中由 Claude 留下的静默覆盖、植入规则、隐藏拒绝与密钥泄露 |
+| 清除提交署名 | [anascs12/no-claude-coauthor](https://github.com/anascs12/no-claude-coauthor) · [Zingzy/no-claude-coauthor](https://github.com/Zingzy/no-claude-coauthor) · [ediiloupatty/declaude](https://github.com/ediiloupatty/declaude) | Git 钩子、插件与历史重写工具，剥离 `Co-Authored-By: Claude` 并刷新贡献者列表 |
+| 封号拒付维权 | [banned-by-anthropic-public](https://github.com/maxkle1nz/banned-by-anthropic-public) · [banwave.io](https://banwave.io) | 封号与断服公开档案库（[bannedbyanthropic.com](https://bannedbyanthropic.com)）及 Stripe / 发卡行拒付（Chargeback）维权指南 |
+| 无 Claude 工具 | [xvirobotics/metabot](https://github.com/xvirobotics/metabot) | 采用 `MITNC-1.0` 的自托管多模型 Agent 工作台（1k+ Stars），无 Claude 依赖 |
 
-## 声明
+### 屏蔽网站爬虫（`robots.txt`）
 
-开发者仍可使用 Claude 和 Claude Code 处理有权使用的材料。草案针对 Anthropic 及相关主体为自身目的采集、留存和使用作品的行为。保密、隐私和第三方授权义务继续适用。
-
-自愿声明表达作者意愿，不改变现行许可。受限许可仅适用于权利人有权另行授权的内容。既有授权、第三方权利和法定例外须分别核对。
-
-倡议和自愿声明提供 [20 种语言](translations/README.md)。许可与合同草案提供中英文对照。
-
-## 协议
-
-| 适用场景 | 文件 | 适用范围 |
-| --- | --- | --- |
-| 现有开源项目 | [MIT](kit/licenses/mit.md) · [Apache-2.0](kit/licenses/apache-2.md) · [GPL](kit/licenses/gpl-3.md) · [BSD](kit/licenses/bsd-3.md) | 表达意愿，现行权利不变 |
-| 自有作品 | [源码](kit/assets/source.md) · [论文](kit/assets/publication.md) · [设计和音视频](kit/assets/media.md) | 对特定主体设限的独立许可 |
-| 研究材料 | [数据集](kit/assets/data.md) · [权重](kit/assets/weights.md) · [题库](kit/assets/benchmarks.md) | 分别列明权属、版本与排除项 |
-| 软件与服务 | [商业合同](kit/services/commercial.md) · [闭源软件](kit/services/eula.md) · [SaaS](kit/services/saas.md) · [API](kit/services/api.md) | 需有效纳入双方接受的合同 |
-| 网站与文档 | [抓取指引](kit/web/robots.md) · [训练爬虫](kit/web/training.md) · [网关](kit/web/access.md) | 声明偏好或配置访问控制 |
-
-**0.1 讨论稿**　每份文件含中英文、使用说明、适用范围与参考资料。尚未经过法律审核。请根据适用法律、权属和已签合同核对。含主体排除的许可不符合 [OSI 开源定义第 5 条](https://opensource.org/osd)。请勿将它标成标准 MIT、Apache、GPL 或 CC。
-
-## 使用
-
-### 项目声明
-
-从[声明目录](kit/README.md)选出对应文件，将所需语言的声明贴到 README 的独立段落。保留原 LICENSE、NOTICE 和第三方归属。声明不能收回此前已授予的权利。
-
-### 网站采集
-
-[抓取规则](kit/web/robots.txt)可合并至对应站点根目录的 `/robots.txt`，保留已有配置。
+将 [抓取规则](kit/web/robots.txt) 合并进站点根目录 `/robots.txt`（仅拦训练、保留搜索收录时只留第一组；详见 [Anthropic 爬虫说明](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) · [RFC 9309](https://www.rfc-editor.org/rfc/rfc9309.html) · [网关规则](kit/web/access.md)）：
 
 ```text
 User-agent: ClaudeBot
@@ -88,34 +78,33 @@ User-agent: Claude-SearchBot
 Disallow: /
 ```
 
-第一组针对训练采集，第二组针对搜索索引。如果希望继续出现在 Claude 搜索中，只用第一组。两组都未指定用户主动请求的 Claude-User 或 Claude-Agent。规则不会删除已取得的副本。请核对 [Anthropic 的说明](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)和[协议的边界](https://www.rfc-editor.org/rfc/rfc9309.html)。
+### 封号不退款：协商与银行拒付（Chargeback）
 
-### 文件导出
+付费后被无故封号且拒退余额时，参考社区维权记录（[bannedbyanthropic.com](https://bannedbyanthropic.com) · [banwave.io](https://banwave.io)）按顺序处理：
 
-用 Python 3.9 或更新版本在仓库根目录执行。只依赖标准库。脚本不联网，不替换项目许可，也不覆盖现有文件。
+1. 想找回账号和历史记录，先走官方申诉，别急着找银行；一旦发起拒付，账号与支付卡会被平台永久拉黑，内部工单也会冻结。
+2. 决定追款后，先存好 Stripe 发票号、扣款时间和封号截图，提一次账单工单要求人工按未使用的服务期退款（欧盟、英国等地可直接援引 14 天法定退款权；App Store / Google Play 订阅直接找苹果或谷歌退）。
+3. 客服推诿或拒退时，拿上述截图联系发卡行（Visa / Mastercard / Amex 或欧洲 SEPA）按「未提供已付费服务（Services not rendered）」发起争议拒付（Chargeback）。争议单经卡组织进入 Stripe 争议系统追款，高拒付率也会让商户面临通道审查与罚金。
+4. 遇到批量误封吞款或重复扣费，可同步把记录投诉至美国 FTC、欧盟 ECC-Net 或所在地消保部门。
 
-```sh
-python3 scripts/export.py mit --lang zh --out statement.md
-python3 scripts/export.py api --lang both --holder '示例公司' \
-  --scope '服务 v2，限自有接口返回字段' --date '2027-01-01' \
-  --contact 'legal@example.org' --agreement '示例客户，主合同第 01 号' \
-  --out api-review.md
-```
+---
 
-[机器可读目录](kit/index.json)　·　[操作与核对清单](docs/usage.md)　·　[提案 Skill](skills/no-claude-proposal/SKILL.md)
+## 背景
 
-## 仓库
+2026 年 12 月 18 日，Anthropic [宣布](https://www.anthropic.com/news/expanding-safeguards-ai-research)从下一代 Opus 起拦截外部用户的大语言模型预训练研究请求（含小模型实验），公司内部研究模型却不受限制——拿全行业的开源代码与论文训练模型，再把外部研究者挡在门外。次日，The Shop 发布排除 Anthropic 的 [MITNC-1.0](https://github.com/the-shop/mitnc)。
 
-[文档目录](kit/README.md)　·　[参与指南](CONTRIBUTING.md)　·　[翻译](translations/README.md)
+同时，Anthropic 在账号风控与扣款上长期傲慢：大量 Pro / Max / Team 订阅者与 API 预充值用户在扣款后遭自动风控直接封号，平台援引单方条款拒不按比例退还剩余费用，申诉入口与机器人客服循环推诿。本项目针对平台这套不对等规则，个人开发者仍可自行选择工具。详见[公开信](docs/position.zh-CN.md) · [条款分析](docs/analysis.zh-CN.md) · [讨论出处](assets/SOURCES.md) · [原版封面](assets/cover.png)。
 
-签名墙独立维护。网站源码和参与者数据不在本仓库及其许可范围内。
+---
 
-提案工具仅用于自有项目或明确邀请讨论的项目。克隆仓库、安装工具或使用模板均不会自动创建提案或提交变更。
+## 世界签名墙
 
-### 来源与许可
+<div align="center">
+  <a href="https://noclaude.spacepixel.cn/">
+    <img src="assets/preview/zh-CN-default.jpg" alt="世界签名墙 · 默认地图" width="880">
+  </a>
+</div>
 
-保留 The Shop 的[原始提交](https://github.com/the-shop/mitnc/commit/c60939f0d38bcd3368c16680de33d2cf96adb87a)、[原说明](upstream/README.md)和[许可原文](LICENSE)。本仓库沿用 MITNC-1.0，受限源码可见。模板中的拟议条款只供选择和审阅，不自动替换本仓库或使用者项目的许可。第三方图标、公开帖文及 [Unicode 数据](translations/UNICODE-LICENSE.txt)按各自权利和条款处理。
+## 说明
 
-### 版本与核验
-
-[发行包](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1)提供单份声明、20 种语言的声明包、独立 Skill 和完整资料。下载所需文件及同版 `SHA256SUMS`，在下载目录用 `shasum -a 256 文件名` 与清单中对应行比对。学术引用见 [CITATION.cff](CITATION.cff)。
+只贴声明不会改动原来的开源协议，也不能收回以前已经授出的权限。像 `MITNC-1.0` 这种把特定公司排除在外的协议，不符合 [OSI 开源定义第 5 条](https://opensource.org/osd)，属于「源码可见（Source-available）」，不要再标成标准 MIT、Apache、GPL 或 CC。本仓库 [40 份协议草稿](kit/README.md)（[索引](kit/index.json) · [核对清单](docs/usage.md)）均为 0.1 讨论稿，未经律师审查。本仓库保留 The Shop 的[原始提交](https://github.com/the-shop/mitnc/commit/c60939f0d38bcd3368c16680de33d2cf96adb87a)、[原说明](upstream/README.md)与 [MITNC-1.0](LICENSE)；第三方素材与 [Unicode 数据](translations/UNICODE-LICENSE.txt) 按各自条款处理，签名墙独立维护。[v0.1.0-preview.1 发行包](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1) 可用同版 `SHA256SUMS` 校验，学术引用见 [CITATION.cff](CITATION.cff)。
