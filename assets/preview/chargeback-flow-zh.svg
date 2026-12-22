@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="t">
+  <title id="t">封号不退款：发卡行争议拒付（Chargeback）四步流程</title>
+  <rect width="900" height="230" rx="12" fill="#fafafa" stroke="#e5e7eb" stroke-width="1.5"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+    <text x="28" y="34" font-size="14" font-weight="700" fill="#111827">真实付费后遭单方封号且拒不退款 · 追款流程（仅限真实受损订单，决定弃用账号后再发起）</text>
+
+    <!-- Step 1 -->
+    <rect x="24" y="54" width="192" height="148" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+    <rect x="24" y="54" width="192" height="30" rx="8" fill="#1f2937"/>
+    <rect x="24" y="76" width="192" height="8" fill="#1f2937"/>
+    <text x="36" y="74" font-size="12.5" font-weight="700" fill="#ffffff">1 · 留存 4 份凭证截图</text>
+    <text x="36" y="106" font-size="11.5" fill="#374151">• Stripe 扣款收据 / 发票号</text>
+    <text x="36" y="128" font-size="11.5" fill="#374151">• 银行卡实际入账扣款记录</text>
+    <text x="36" y="150" font-size="11.5" fill="#374151">• 带时间的账号封禁断服页</text>
+    <text x="36" y="172" font-size="11.5" fill="#374151">• 客服拒退或超时未回记录</text>
+
+    <!-- Arrow 1 -->
+    <path d="M222 128h14m-5-5 5 5-5 5" stroke="#9ca3af" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Step 2 -->
+    <rect x="242" y="54" width="192" height="148" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+    <rect x="242" y="54" width="192" height="30" rx="8" fill="#1f2937"/>
+    <rect x="242" y="76" width="192" height="8" fill="#1f2937"/>
+    <text x="254" y="74" font-size="12.5" font-weight="700" fill="#ffffff">2 · 提一次人工退款工单</text>
+    <text x="254" y="106" font-size="11.5" fill="#374151">• 满足卡组织「先联系商户」要求</text>
+    <text x="254" y="128" font-size="11.5" fill="#374151">• 要求按未履约天数退还余额</text>
+    <text x="254" y="150" font-size="11.5" fill="#374151">• 欧盟/英国援引 14 天法定退费</text>
+    <text x="254" y="172" font-size="11.5" fill="#374151">• 遭到驳回即拿到关键拒退证据</text>
+
+    <!-- Arrow 2 -->
+    <path d="M440 128h14m-5-5 5 5-5 5" stroke="#9ca3af" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Step 3 -->
+    <rect x="460" y="54" width="192" height="148" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.4"/>
+    <rect x="460" y="54" width="192" height="30" rx="8" fill="#c93528"/>
+    <rect x="460" y="76" width="192" height="8" fill="#c93528"/>
+    <text x="472" y="74" font-size="12.5" font-weight="700" fill="#ffffff">3 · 向发卡行提争议拒付</text>
+    <text x="472" y="106" font-size="11.5" font-weight="600" fill="#111827">理由：未提供已付费服务</text>
+    <text x="472" y="128" font-size="11.5" fill="#374151">• Visa 争议码：13.1</text>
+    <text x="472" y="150" font-size="11.5" fill="#374151">• Mastercard 争议码：4853</text>
+    <text x="472" y="172" font-size="11.5" fill="#374151">• 经卡组织进入 Stripe 追款</text>
+
+    <!-- Arrow 3 -->
+    <path d="M658 128h14m-5-5 5 5-5 5" stroke="#9ca3af" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Step 4 -->
+    <rect x="678" y="54" width="198" height="148" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+    <rect x="678" y="54" width="198" height="30" rx="8" fill="#1f2937"/>
+    <rect x="678" y="76" width="198" height="8" fill="#1f2937"/>
+    <text x="690" y="74" font-size="12.5" font-weight="700" fill="#ffffff">4 · 公开归档与监管投诉</text>
+    <text x="690" y="106" font-size="11.5" fill="#374151">• bannedbyanthropic.com</text>
+    <text x="690" y="128" font-size="11.5" fill="#374151">• 美国 FTC 消费者投诉</text>
+    <text x="690" y="150" font-size="11.5" fill="#374151">• 欧盟 ECC-Net / 英国消保</text>
+    <text x="690" y="172" font-size="11.5" fill="#6b7280">注：拒付后该卡与号永久封禁</text>
+  </g>
+</svg>

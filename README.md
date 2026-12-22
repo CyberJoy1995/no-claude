@@ -63,7 +63,7 @@ python3 scripts/export.py source --lang both --holder '权利人' --scope 'v1.0'
 | 防火墙与蜜罐 | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) · [nepenthes-py](https://github.com/NEPENTHESWEB/nepenthes-py) · [Pyison](https://github.com/JonasLong/Pyison) · [Sarracenia](https://github.com/amenyxia/Sarracenia) | Web AI 请求校验防火墙，以及把无视规则的爬虫困在无限假页面迷宫中的反 AI 蜜罐（Tarpit） |
 | 仓库取证扫描 | [tornikeo/declaude](https://github.com/tornikeo/declaude) | 只读扫描器，排查仓库中由 Claude 留下的静默覆盖、植入规则、隐藏拒绝与密钥泄露 |
 | 清除提交署名 | [anascs12/no-claude-coauthor](https://github.com/anascs12/no-claude-coauthor) · [Zingzy/no-claude-coauthor](https://github.com/Zingzy/no-claude-coauthor) · [ediiloupatty/declaude](https://github.com/ediiloupatty/declaude) | Git 钩子、插件与历史重写工具，剥离 `Co-Authored-By: Claude` 并刷新贡献者列表 |
-| 封号拒付维权 | [banned-by-anthropic-public](https://github.com/maxkle1nz/banned-by-anthropic-public) · [banwave.io](https://banwave.io) | 封号与断服公开档案库（[bannedbyanthropic.com](https://bannedbyanthropic.com)）及 Stripe / 发卡行拒付（Chargeback）维权指南 |
+| 封号拒付维权 | [图文教程与模板](docs/chargeback.zh-CN.md) · [banned-by-anthropic](https://github.com/maxkle1nz/banned-by-anthropic-public) · [banwave.io](https://banwave.io) | Visa `13.1` / 万事达 `4853` 发卡行拒付实操教程（含 Stripe 规则核验截图）、封号档案库（[bannedbyanthropic.com](https://bannedbyanthropic.com)） |
 | 无 Claude 工具 | [xvirobotics/metabot](https://github.com/xvirobotics/metabot) | 采用 `MITNC-1.0` 的自托管多模型 Agent 工作台（1k+ Stars），无 Claude 依赖 |
 
 ### 屏蔽网站爬虫（`robots.txt`）
@@ -78,14 +78,16 @@ User-agent: Claude-SearchBot
 Disallow: /
 ```
 
-### 封号不退款：协商与银行拒付（Chargeback）
+### 封号不退款：发卡行拒付（Chargeback）教程
 
-付费后被无故封号且拒退余额时，参考社区维权记录（[bannedbyanthropic.com](https://bannedbyanthropic.com) · [banwave.io](https://banwave.io)）按顺序处理：
+**[查看完整图文教程、Stripe 规则截图与申诉话术模板 →](docs/chargeback.zh-CN.md)**
+
+根据 [Stripe 官方争议监控规则](https://docs.stripe.com/disputes/monitoring-programs)，Visa（VAMP）与 Mastercard（ECP/ECM）按**交易笔数比例**考核商户拒付率（超标可处以按月递增罚金直至暂停信用卡收款资格；单靠个人拒付不会直接搞垮企业业务走云账单的 Anthropic，但能让真实被吞款的付费用户合法追回资金并拉高其消费端风控成本）。仅限真实付费后遭断服拒退的订单按顺序维权（严禁恶意刷单拒付）：
 
 1. 想找回账号和历史记录，先走官方申诉，别急着找银行；一旦发起拒付，账号与支付卡会被平台永久拉黑，内部工单也会冻结。
-2. 决定追款后，先存好 Stripe 发票号、扣款时间和封号截图，提一次账单工单要求人工按未使用的服务期退款（欧盟、英国等地可直接援引 14 天法定退款权；App Store / Google Play 订阅直接找苹果或谷歌退）。
-3. 客服推诿或拒退时，拿上述截图联系发卡行（Visa / Mastercard / Amex 或欧洲 SEPA）按「未提供已付费服务（Services not rendered）」发起争议拒付（Chargeback）。争议单经卡组织进入 Stripe 争议系统追款，高拒付率也会让商户面临通道审查与罚金。
-4. 遇到批量误封吞款或重复扣费，可同步把记录投诉至美国 FTC、欧盟 ECC-Net 或所在地消保部门。
+2. 决定追款后，存好 Stripe 发票号、入账记录和封号断服截图，先提一次账单工单要求人工按未使用的服务期退款（欧盟、英国等地直接援引 14 天法定退款权；App Store / Google Play 订阅直接找苹果或谷歌退）。
+3. 客服推诿或拒退时，拿凭证联系发卡行（不要选盗刷，明确按 **Visa `13.1` / Mastercard `4853`「未提供已付费服务 Services not rendered」**）发起争议拒付，经卡组织进入 Stripe 追回款项。
+4. 遇到批量误封吞款或重复扣费，同步登记至 [bannedbyanthropic.com](https://bannedbyanthropic.com) 并投诉至美国 FTC 或欧盟 ECC-Net。
 
 ---
 

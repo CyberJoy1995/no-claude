@@ -20,3 +20,9 @@
 [默认地图](../docs/preview.md)截自正式网站首次开放时的中英文首页。两侧帖文摘录展示的是公开讨论，不能据此推断作者已签名或认可本项目。
 
 The default maps show the public site at launch. The posts in the banners document the public discussion. They do not imply endorsement or participation. Geographic outlines use [Natural Earth](https://www.naturalearthdata.com/), with location attribution to [DB-IP](https://db-ip.com/). Credits include [flag-icons](preview/credits/flag-icons-LICENSE.txt), [Lucide](preview/credits/Lucide-LICENSE.txt), [Caveat](preview/credits/Caveat-LICENSE.txt) and [Simple Icons](SIMPLE-ICONS-LICENSE.md).
+
+## 争议规则与档案截图 · Dispute & archive screenshots
+
+- [stripe-monitoring.jpg](preview/stripe-monitoring.jpg) · 截自 [Stripe 官方文档：Dispute and fraud card monitoring programs](https://docs.stripe.com/disputes/monitoring-programs)（2026-12-22），仅用于核验和说明卡组织争议监控规则。
+- [banned-by-anthropic.jpg](preview/banned-by-anthropic.jpg) · 截自 [bannedbyanthropic.com](https://bannedbyanthropic.com)（2026-12-22，公开仓库 [maxkle1nz/banned-by-anthropic-public](https://github.com/maxkle1nz/banned-by-anthropic-public)），仅用于说明公开封号案例归档渠道。
+- 商标与页面版式归各自权利人所有，不随本仓库协议模板授权。

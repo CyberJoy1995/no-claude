@@ -63,7 +63,7 @@ Submit new tools, blocklists, and verified cases via [CONTRIBUTING.md](CONTRIBUT
 | Firewalls & tarpits | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) · [nepenthes-py](https://github.com/NEPENTHESWEB/nepenthes-py) · [Pyison](https://github.com/JonasLong/Pyison) · [Sarracenia](https://github.com/amenyxia/Sarracenia) | Web AI challenge firewall and Markov-maze tarpits draining uncooperative scrapers |
 | Forensics | [tornikeo/declaude](https://github.com/tornikeo/declaude) | Read-only scanner for silent overrides, planted rules, hidden denials, and secret leaks left by Claude |
 | Attribution | [anascs12/no-claude-coauthor](https://github.com/anascs12/no-claude-coauthor) · [Zingzy/no-claude-coauthor](https://github.com/Zingzy/no-claude-coauthor) · [ediiloupatty/declaude](https://github.com/ediiloupatty/declaude) | Git hooks, plugins, and history scrubbers removing `Co-Authored-By: Claude` |
-| Ban & chargeback | [banned-by-anthropic-public](https://github.com/maxkle1nz/banned-by-anthropic-public) · [banwave.io](https://banwave.io) | Public lockout archive ([bannedbyanthropic.com](https://bannedbyanthropic.com)) and Stripe / card chargeback guides |
+| Ban & chargeback | [Tutorial & Templates](docs/chargeback.en.md) · [banned-by-anthropic](https://github.com/maxkle1nz/banned-by-anthropic-public) · [banwave.io](https://banwave.io) | Step-by-step Visa `13.1` / MC `4853` chargeback guide (with Stripe rule screenshots) and lockout archive ([bannedbyanthropic.com](https://bannedbyanthropic.com)) |
 | Claude-free | [xvirobotics/metabot](https://github.com/xvirobotics/metabot) | Self-hosted multi-model agent workspace (1k+ stars) under `MITNC-1.0` |
 
 ### Block Web Crawlers (`robots.txt`)
@@ -78,14 +78,16 @@ User-agent: Claude-SearchBot
 Disallow: /
 ```
 
-### Banned Without Refund: Negotiation & Bank Chargebacks
+### Banned Without Refund: Card Chargeback Guide
 
-When a paid account is locked without refund, follow the order documented by affected users ([bannedbyanthropic.com](https://bannedbyanthropic.com) · [banwave.io](https://banwave.io)):
+**[Full illustrated tutorial, Stripe rule screenshots & dispute templates →](docs/chargeback.en.md)**
+
+Under [Stripe’s card-network monitoring rules](https://docs.stripe.com/disputes/monitoring-programs), Visa (VAMP) and Mastercard (ECP/ECM) track dispute rates by **transaction count**—imposing dispute fees, escalating monthly fines, and risking loss of card processing if thresholds are breached (consumer chargebacks alone will not topple cloud-invoiced enterprise giants like Anthropic, but they are the most effective lawful way for genuinely locked-out paying users to recover funds and impose real dispute costs). For genuine paid orders cut off without refund only:
 
 1. If you still want the account and chat history back, appeal first before calling your bank—filing a chargeback permanently blacklists the account and card and freezes internal tickets.
-2. Once you decide to recover your money, save the Stripe invoice ID, charge timestamp, and ban screenshot, and submit one billing ticket asking a human for a prorated refund of unused paid time (cite EU/UK 14-day cooling-off rules where applicable; refund App Store / Google Play subscriptions through Apple or Google).
-3. If support refuses or loops, take those screenshots to your card issuer (Visa, Mastercard, Amex, or SEPA recall) and dispute the charge under *Services not rendered*. Card networks route the dispute into Stripe’s merchant dispute system, recovering funds and subjecting high-dispute merchants to processor scrutiny and fees.
-4. For mass post-payment lockouts or duplicate charges, send the same record to the US FTC, European Consumer Centres (ECC-Net), or your local consumer regulator.
+2. Once you decide to recover your money, save the Stripe invoice, posted statement entry, and ban screenshot, and submit one billing ticket asking a human for a prorated refund of unused paid time (cite EU/UK 14-day rules where applicable; refund App Store / Google Play subscriptions through Apple or Google).
+3. If support refuses or loops, take those proofs to your card issuer under **Visa `13.1` / Mastercard `4853` (*Services not rendered*)**—never misreport it as a stolen card.
+4. Log redacted cases at [bannedbyanthropic.com](https://bannedbyanthropic.com) and report systematic post-payment lockouts to the US FTC or EU ECC-Net.
 
 ---
 
