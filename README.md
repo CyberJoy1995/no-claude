@@ -78,16 +78,16 @@ User-agent: Claude-SearchBot
 Disallow: /
 ```
 
-### 封号不退款：发卡行拒付（Chargeback）教程
+### 封号不退款：找发卡行拒付（Chargeback）
 
-**[查看完整图文教程、Stripe 规则截图与申诉话术模板 →](docs/chargeback.zh-CN.md)**
+**[详细图文流程、Stripe 规则截图与中英文申诉模板 →](docs/chargeback.zh-CN.md)**
 
-根据 [Stripe 官方争议监控规则](https://docs.stripe.com/disputes/monitoring-programs)，Visa（VAMP）与 Mastercard（ECP/ECM）按**交易笔数比例**考核商户拒付率（超标可处以按月递增罚金直至暂停信用卡收款资格；单靠个人拒付不会直接搞垮企业业务走云账单的 Anthropic，但能让真实被吞款的付费用户合法追回资金并拉高其消费端风控成本）。仅限真实付费后遭断服拒退的订单按顺序维权（严禁恶意刷单拒付）：
+Anthropic 网页端订阅走 Stripe 刷卡通道。Visa 和万事达都按「争议笔数占比」处罚商户，20 美元和 1,000 美元算同一笔，每笔还要扣商户争议费，长期超标会被卡组织暂停信用卡收款资格。Anthropic 的大头企业收入走 AWS / Google Cloud 账单，单靠个人拒付不会把它搞垮，但真遇到「刚扣钱就封号、客服拒不退费」时，找发卡行提拒付能把自己的钱追回来，也能让它每吞一笔钱就多吃一笔争议费（只针对真实被封号吞钱的账单，别故意刷单拒付）：
 
-1. 想找回账号和历史记录，先走官方申诉，别急着找银行；一旦发起拒付，账号与支付卡会被平台永久拉黑，内部工单也会冻结。
-2. 决定追款后，存好 Stripe 发票号、入账记录和封号断服截图，先提一次账单工单要求人工按未使用的服务期退款（欧盟、英国等地直接援引 14 天法定退款权；App Store / Google Play 订阅直接找苹果或谷歌退）。
-3. 客服推诿或拒退时，拿凭证联系发卡行（不要选盗刷，明确按 **Visa `13.1` / Mastercard `4853`「未提供已付费服务 Services not rendered」**）发起争议拒付，经卡组织进入 Stripe 追回款项。
-4. 遇到批量误封吞款或重复扣费，同步登记至 [bannedbyanthropic.com](https://bannedbyanthropic.com) 并投诉至美国 FTC 或欧盟 ECC-Net。
+1. 还想申诉找回账号和聊天记录，就别找银行；一旦提了拒付，账号和这张卡基本会被永久拉黑，官方工单也会直接停掉。
+2. 决定不要号、只要钱：存好 Stripe 收据、银行入账记录和封号页面截图，先给官方发一封工单要求退还剩下没用的天数（欧盟、英国用户直接提 14 天法定退款；App Store / Google Play 订阅直接找苹果或谷歌退）。
+3. 客服拿模板打发或不回，直接找发卡行客服，选 **「未提供已付费服务」（Visa 码 `13.1` / 万事达码 `4853`）** 提交易争议——千万别报成「盗刷」，报盗刷一查付款 IP 就会输。
+4. 顺手把脱敏经过记到 [bannedbyanthropic.com](https://bannedbyanthropic.com)，有精力再向美国 FTC 或欧盟 ECC-Net 投一份记录。
 
 ---
 

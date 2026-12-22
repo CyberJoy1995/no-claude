@@ -1,114 +1,81 @@
-# 封号不退款：发卡行拒付（Chargeback）核验与实操教程
+# 被封号还不退钱：怎么找发卡行把钱追回来
 
-[返回首页](../README.md) · [English](chargeback.en.md) · [公开档案库](https://bannedbyanthropic.com) · [封号潮维权指南](https://banwave.io)
+[返回首页](../README.md) · [English](chargeback.en.md) · [封号公开档案](https://bannedbyanthropic.com) · [封号潮退款指南](https://banwave.io)
 
-近期 X（Twitter）与开发者社区流传一种说法：「平台扣款后封号拒绝提供服务，只要大家都找银行发起拒付（Chargeback），就能断掉它的收款通道、拖垮公司。」
+X（Twitter）上一直有人讨论一招：「平台收了钱却封号拒绝提供服务，只要大家都找银行发起拒付（Chargeback），就能断掉它的收款通道、拖垮这家公司。」
 
-下面基于 Stripe 与卡组织（Visa / Mastercard）公开规则做实据核验，并给出**真实受损付费用户**追回款项的完整步骤与申诉模板。
-
----
-
-## 一、真假核验：卡组织拒付规则到底是怎么运作的？
+这话半真半假。真的一半在卡组织规则里写得很清楚：Claude 的网页订阅和自助充值走的是 Stripe。Visa（VAMP 计划）和万事达（ECM 计划）考核商户拒付率**只算笔数比例，不算金额**，20 美元和 1,000 美元在系统里权重一样，每出一笔争议商户还要额外赔一笔不可退的争议手续费。按下面 Stripe 官方文档的原话，商户拒付率超标（Visa 满 5 笔且达 0.5% 进非合规线、满 1,500 笔且达 1.5% 进超标线；万事达满 100 笔且达 1.5% 起按月罚 1,000 到 20 万美元）且限期降不下来，卡组织确实可以直接停掉它刷信用卡的资格。靠单个 Stripe 账户吃饭的中小 SaaS，真会被这一招直接断掉现金流。
 
 ![Stripe 官方文档：卡组织争议与欺诈监控计划](../assets/preview/stripe-monitoring.jpg)
 
-来源：[Stripe 官方文档 · Dispute and fraud card monitoring programs](https://docs.stripe.com/disputes/monitoring-programs)（核验截取于 2026-12-22）
+（截自 [Stripe 官方文档：Dispute and fraud card monitoring programs](https://docs.stripe.com/disputes/monitoring-programs)，重点看倒数第二段：*“can result in the network refusing to process further payments to you. This can put your ability to accept any credit card payments at risk.”*）
 
-### 1. 属实的部分：卡组织确实按「笔数比例」处罚并可暂停收款
+夸大的一半是体量：Anthropic 大头的企业收入走的是对公账单、AWS Bedrock 和 Google Cloud 云市场结算，根本不进消费端信用卡的分母；加上个人端每月续费笔数巨大，光靠散户拒付不可能把整家公司搞垮。
 
-Anthropic 的网页端订阅（Pro / Max / Team）与自助 API 充值走 **Stripe** 信用卡通道。根据上图 Stripe 官方文档披露的卡组织监控条款：
+**但这招对普通用户依然最管用。** 刚扣完 20 美元 Pro 或 200 美元 Max 就被自动风控秒封、找客服只收到一句「违反条款不予退费」时，找发卡行提争议是唯一能把钱硬拿回来的合法路子；而且每成功一笔，平台都要实打实吃进争议手续费和通道风控计数，不能白吞你的钱。
 
-- **按笔数计算，不按金额大小**：一笔 20 美元的争议与一笔 1,000 美元的争议在卡组织监控率中权重相同。只要资金因争议划出商户账户（无论最终胜负），都会计入争议笔数，且商户每笔还需额外承担不可退的争议手续费。
-- **Visa VAMP（Visa 收单监控计划）**：统计当月「争议笔数（TC15）+ 早期欺诈报告（TC40）」占当月总入账笔数的比例。非合规线为 **5 笔且达 0.5%**（可处以罚金）；欧美亚太地区超标线（Excessive）为 **1,500 笔且达 1.5%**。
-- **Mastercard ECP / ECM（万事达超额拒付计划）**：当月达 **100–299 笔且拒付率达 1.5%–2.99%** 即列入 ECM（超额拒付商户），第 2–3 个月起按月罚款 **1,000 美元**，连续不达标最高递增至每月 **100,000 美元**（HECM 档最高每月 **200,000 美元**，第 4 个月起每超 300 笔再加收每笔 5 美元），且须连续 3 个月低于阈值才能移出名单。
-- **最高处罚确实是断掉刷卡通道**：Stripe 官方文档原文写明——*“Failure to comply with the requirements of a program within the specified time period can result in the network refusing to process further payments to you. This can put your ability to accept any credit card payments at risk.”*（逾期未能整改可导致卡组织拒绝继续处理收款，危及接受任何信用卡付款的能力。）对依赖 Stripe 单一收款账户的中小 SaaS 公司，这确实足以直接断流。
+## 动手前先看清三件事
 
-### 2. 夸大的部分：单靠个人拒付并不会直接「拖垮」Anthropic
+1. 只针对**真付了钱、真被封号断服、客服还不退余额**（或者被重复扣款）的账单。千万别为了凑热闹故意开会员再去拒付——那属于恶意拒付（Friendly Fraud），银行一查就输，还会搞坏你自己的银行征信和 Stripe 支付记录。
+2. 一旦找银行发起拒付，那个 Claude 账号、邮箱和这张卡基本会被永久拉黑，官方内部的申诉工单也会立刻冻结。如果号里还有重要项目想救回来，先老老实实申诉，别碰拒付；确定不要号、只要钱了，再往下走。
+3. 如果你是在苹果 App Store 或 Google Play 内购订的，收款方是苹果和谷歌，直接去 [reportaproblem.apple.com](https://reportaproblem.apple.com/) 或 Google Play 订单记录里点退款就行，千万别对苹果/谷歌账单提银行拒付，免得把自己的 Apple ID 或谷歌号搞封了。
 
-把这套机制说成能直接搞垮 Anthropic 并不准确，原因有两点：
-- **收入结构不同**：Anthropic 的大额企业收入大量走企业对公账单、AWS Bedrock 与 Google Cloud Vertex AI 云市场结算，不在消费端信用卡监控分母内。
-- **分母庞大且有预拦截**：其全球消费端每月自动续费总笔数极大，且大商户通常接入争议前自动退款工具（如 Visa RDR）来压低正式进入 TC15 的比例。
+## 追款四步
 
-**真正实际的价值在于**：对于「刚扣完 20 / 100 / 200 美元订阅费或充完 API 余额就被无预警封号、找客服只收到机器人拒退模板」的真实受害者，向发卡行提起「未提供已付费服务」争议是**合法拿回自己钱的最直接手段**，同时每一笔真实争议都会直接增加商户侧的争议成本与风控压力，迫使其不敢无成本吞没用户未使用的预付款。
+![发卡行追款四步](../assets/preview/chargeback-flow-zh.svg)
 
----
+### 1. 存好四张截图
 
-## 二、重要前提与法律红线
+银行处理争议只认凭证，先把这四样截好拼成一个 PDF：
 
-1. **仅限真实受损订单维权**：只有在你**确实支付了费用、在服务期内被平台单方封禁断服、且平台拒绝按未履约期退款**（或出现重复扣款、未授权升级扣款）时，才可向发卡行如实申报争议。**严禁为了凑拒付率故意订阅再恶意拒付或伪造截图**——恶意拒付（Friendly Fraud）涉嫌银行卡欺诈，不仅会败诉，还会损害个人银行征信并被 Stripe 全局风控拉黑。
-2. **保号与拒付二选一**：只要发起银行拒付，对应的 Claude 账号、邮箱及该张银行卡几乎必定被平台永久拉黑，且争议处理期间平台内部客服工单会直接冻结。如果账号里还有重要历史项目想申诉找回，**先走申诉，不要发起拒付**；已经申诉无望、决定彻底弃用只拿回钱时，再走下面流程。
-3. **App Store / Google Play 订阅除外**：通过苹果或谷歌内购扣款的订单商户是 Apple / Google，直接去 [reportaproblem.apple.com](https://reportaproblem.apple.com/) 或 Google Play 订单页点「未收到所购服务」申请退款即可，不要直接对苹果/谷歌账单发起银行拒付（否则可能导致你自己的 Apple ID / Google 账号受限）。
+- 邮箱里收到的 **Stripe 收据或发票（Receipt / Invoice）**，能看清金额、扣款日期、发票号和服务起止周期（比如 `Dec 18, 2026 – Jan 18, 2027`）。
+- 银行 App 里这笔钱**已经入账（Posted / Settled）**的账单记录（还在待入账 Pending 的要等入账后才能提争议）。
+- 登录 `claude.ai` 或 API 后台弹出的 **`Your account has been disabled` 封号截图**，最好把电脑屏幕上的日期时间一起截进去，证明钱刚扣完服务就被掐断了。
+- 你找官方客服要退款、对方**拒绝退费（或超过 5–7 个工作日根本不理你）**的邮件或工单截图。
 
----
+### 2. 先给官方发一封退款邮件（拿拒退证据）
 
-## 三、四步追款实操教程
-
-![发卡行争议拒付四步流程](../assets/preview/chargeback-flow-zh.svg)
-
-### 第一步：集齐 4 张关键证据截图
-
-银行争议专员只看客观凭证，按顺序存好以下 4 份材料（建议合并成一个 PDF）：
-
-1. **Stripe 扣款收据 / 发票（Invoice / Receipt）**：邮箱里收到的 Anthropic / Stripe 扣款邮件或 PDF，上面要有明确金额、币种、交易日期、发票号以及服务周期（例如 `Dec 18, 2026 – Jan 18, 2027`）。
-2. **银行账单入账截图**：银行 App 或对账单中该笔交易**已入账（Settled / Posted）**的记录（待入账 Pending 状态通常要等入账后才能提正式争议）。
-3. **账号被封禁 / 无法访问服务的截图**：登录 `claude.ai` 或 `console.anthropic.com` 时提示 `Your account has been disabled` 的页面截图，最好带上屏幕日期时间，直观证明「刚付完整个周期的钱，服务就被单方切断」。
-4. **商户拒绝退款或推诿记录**：你向官方申请按比例退还未使用服务费后，收到机器人/客服拒绝退款的邮件截图（若超过 5–7 个工作日完全无人回复，截取已发送邮件/工单及时间作为「商户不响应」凭证）。
-
-### 第二步：先发一次正式退款请求（必做）
-
-Visa 与 Mastercard 的「未提供服务」争议规则均要求**持卡人已先行尝试联系商户解决**。即使你知道对方大概率用模板驳回，也先发一封简明英文账单申诉（正是为了拿到第 4 张「商户拒退」铁证）：
+Visa 和万事达的规则都要求持卡人**先找过商户沟通**。哪怕明知它的机器人客服会用模板打发你，也先发下面这封邮件——它回绝你的那封信，就是交到银行手里最硬的证据：
 
 ```text
-Subject: Refund Request for Unrendered Paid Service - Invoice #[填写你的发票号]
+Subject: Refund Request for Unrendered Paid Service - Invoice #[填发票号]
 
 Hello Billing Team,
 
-On [扣款日期, 如 Dec 18, 2026], I was charged $[金额] for [Claude Pro / Max / API credits] covering the billing period [服务起止日期].
+On [扣款日期, 如 Dec 18, 2026], I was charged $[金额] for [Claude Pro / Max / API credits] covering [服务周期].
 
-On [被封号日期], my account ([你的注册邮箱]) was abruptly disabled by an automated review, cutting off access to the paid service immediately. Because the service I paid for is no longer being rendered for the remainder of the billing cycle, I am requesting a refund (or prorated refund) of $[金额] to my original payment method within 5 business days.
+On [被封日期], my account ([你的注册邮箱]) was disabled by an automated review, cutting off access immediately. Since the paid service is no longer being provided for the rest of the billing cycle, please refund $[金额] to my original payment method within 5 business days.
 
-[如位于欧盟/英国可加这一句：Under applicable EU/UK consumer protection laws governing digital services, retaining payment while refusing to supply the contracted service entitles the consumer to a refund.]
+[如果在欧盟或英国可加这句：Under applicable EU/UK digital consumer laws, retaining payment while refusing to supply the paid service entitles the customer to a refund.]
 
-If you decline to refund payment for unrendered services, please confirm in writing so I can submit this record to my card issuer.
+If you refuse to refund payment for unrendered services, please confirm in writing so I can forward your response to my card issuer.
 ```
 
-### 第三步：向发卡行提交正式交易争议（Chargeback）
+### 3. 找发卡行提「未提供服务」争议（别选成盗刷）
 
-拿到商户拒退回复（或等待 5–7 个工作日无响应）后，联系你付款卡的**发卡行**（注意：是找发卡银行，不是找 Stripe 客服，Stripe 客服不受理买方直接退款请求）：
+收到拒退回复、或者发信满一周石沉大海后，直接找你付款那张卡的**发卡行**（找银行，别找 Stripe 客服，Stripe 不直接受理买家退钱）。
 
-- **争议类型与卡组织理由码（关键，别选错成盗刷！）**：
-  - 一定要选 **「商户争议 / 未收到商品或服务（Services Not Rendered / Cancelled Recurring Service）」**；
-  - **Visa 卡**对应理由码：**`Reason Code 13.1`（Merchandise / Services Not Received）**；
-  - **Mastercard 万事达卡**对应理由码：**`Reason Code 4853`（Cardholder Dispute – Not Provided）**；
-  - *切勿谎称「卡被盗刷 / 非本人交易」*——因为绑卡支付时带有你的 IP、邮箱或 3DS 验证记录，报盗刷会被商户用付款日志轻松反驳败诉；而报 **`13.1 / 4853`（本人付了钱，但商户单方封号中断履约且拒退剩余款项）** 完全符合事实。
+最容易踩的一个坑：**理由千万别选「卡被盗刷 / 非本人消费」**。绑卡付款时留了你的 IP、邮箱甚至 3DS 验证码，报盗刷商户一交日志你就输了。要实话实说选 **「商户单方中断服务且拒不退款（Services Not Rendered）」**：
+- **Visa 卡**报理由码：**`13.1`（Merchandise / Services Not Received）**
+- **Mastercard 万事达卡**报理由码：**`4853`（Cardholder Dispute – Not Provided）**
 
-- **不同发卡渠道入口**：
-  - **国内银行双币/全币种信用卡（招行、工行、中行、建行、浦发等）**：拨打信用卡背面客服电话转人工，说明「对一笔境外入账消费发起**国际卡组织商业争议（非盗刷，属商户扣款后单方终止服务且拒不退款）**」，按客服邮件指引上传上述 4 份凭证 PDF。
-  - **海外银行 / 金融科技卡（Chase、Amex、Capital One、Citi、Revolut、Wise 等）**：直接在 App 点开该笔已入账交易 → `Report an issue` / `Dispute transaction` → 选择 `I didn't receive the goods or services` 或 `Service was cancelled / terminated by merchant`，上传凭证 PDF。
-  - **欧洲 SEPA 直接扣款**：欧盟银行账户在 SEPA Direct Debit 规则下享有直接撤回权（通常 8 周内可直接在网银一键退回扣款，但同样会导致平台侧账号永久封禁）。
+不同卡的提交地方：
+- **国内银行信用卡（招行、工行、中行、建行、浦发等）**：打卡背面客服电话转人工，直接说「我要对一笔已入账的境外消费提**国际卡组织商业争议**，不是盗刷，是商户收了整月订阅费后单方面封号断掉服务，而且拒绝退款」，客服会发邮件让你上传上面那份 PDF。
+- **海外卡（Chase、Amex、Capital One、Citi、Wise、Revolut 等）**：在网银或 App 点开这笔交易 → `Dispute transaction` / `Report an issue` → 选 `I didn't receive the service` 或 `Cancelled / terminated service`，上传 PDF。
+- **欧洲 SEPA 银行扣款**：欧盟账户在 SEPA Direct Debit 下 8 周内可以直接在网银点撤回扣款（同样会导致平台账号永久拉黑）。
 
-- **发给银行争议部门的说明模板（中英文按需取用）**：
+填银行争议表时直接复制下面这段话就行：
 
 ```text
-【中文说明模板（供国内发卡行填写争议表）】
-本人于 [扣款日期] 向商户 Anthropic (CLAUDE.AI) 支付 [金额] 美元购买周期为 [起止日期] 的在线订阅服务（已入账）。商户在扣款后于 [封号日期] 单方面封禁本人账户并彻底切断服务访问，实际未履行已收费周期的服务。本人已于 [工单日期] 联系商户申请退还未提供服务期间的款项，商户于 [回复日期] 明确拒绝退款（详见附件凭证 1-4）。现依据国际卡组织「未提供已付费服务（Visa 13.1 / Mastercard 4853）」规则申请交易争议追回款项。
+【给国内银行填表用】
+本人于 [扣款日期] 向商户 Anthropic (CLAUDE.AI) 支付 [金额] 美元购买周期为 [起止日期] 的订阅服务（已入账）。商户收款后于 [封号日期] 单方面封禁本人账号并切断服务，未履行已收费周期的服务。本人于 [发信日期] 联系商户要求退还未提供服务期间的费用，商户于 [回复日期] 拒绝退款（收据、断服截图与往来记录见附件）。现按国际卡组织「未提供已付费服务（Visa 13.1 / Mastercard 4853）」申请交易争议追回款项。
 
-[English Dispute Statement for Card Issuers]
-On [Charge Date], merchant Anthropic charged $[Amount] for a paid subscription covering [Billing Period] (Invoice #[Number]). On [Ban Date], shortly after taking payment, the merchant unilaterally disabled my account and terminated all access to the paid service without providing the contracted service period. I contacted the merchant on [Ticket Date] requesting a refund for the unrendered service, and the merchant refused on [Reply Date] (all receipts, lockout proof, and correspondence attached). I am filing a dispute under Services Not Rendered (Visa Reason Code 13.1 / Mastercard 4853) to recover the payment for unprovided services.
+[For overseas card issuers]
+On [CHARGE_DATE], merchant Anthropic charged $[AMOUNT] for a subscription covering [BILLING_PERIOD] (Invoice #[NUMBER]). On [BAN_DATE], shortly after taking payment, the merchant unilaterally disabled my account and cut off all access without delivering the paid service period. I asked the merchant for a refund on [TICKET_DATE] and was refused on [REPLY_DATE] (receipt, lockout screenshot, and reply attached). I am disputing this charge under Services Not Rendered (Visa 13.1 / Mastercard 4853).
 ```
 
-### 第四步：公开案例登记与监管机构投诉
+### 4. 顺手留档与监管投诉
 
 ![BANNED BY ANTHROPIC 公开档案站](../assets/preview/banned-by-anthropic.jpg)
 
-来源：[bannedbyanthropic.com](https://bannedbyanthropic.com) · 开源档案仓库 [maxkle1nz/banned-by-anthropic-public](https://github.com/maxkle1nz/banned-by-anthropic-public)
-
-完成银行争议提交后，还可以将脱敏后的时间线登记到公开档案与消保监管渠道，形成可查证的公共记录：
-
-- **社区公开档案**：前往 [bannedbyanthropic.com](https://bannedbyanthropic.com)（点击 `RECORD MY CASE`）提交脱敏封号与拒退经过；更多欧洲 SEPA 与封号潮申诉细节可参考 [banwave.io](https://banwave.io)。
-- **美国联邦贸易委员会（FTC）**：针对收款后无预警断服且不设有效人工退费通道的做法，可在 [reportfraud.ftc.gov](https://reportfraud.ftc.gov/) 提交商业行为投诉（FTC 不处理单笔退钱，但累计投诉量是启动监管调查的依据）。
-- **欧盟 / 英国及各地消保机构**：欧盟居民可通过 [欧洲消费者中心网络（ECC-Net）](https://commission.europa.eu/live-work-travel-eu/consumer-rights-and-complaints/resolve-your-consumer-complaint/european-consumer-centres-network-ecc-net_en) 投诉数字服务违约；其他司法辖区可同步提交至当地消费者保护委员会。
-
----
-
-*免责声明：本文档仅整理卡组织公开争议规则与消费者合法维权流程供参考，不构成法律或金融建议。所有争议申报必须基于真实交易与真实受损事实。*
+提交完银行争议后，可以把抹掉隐私信息的经过记到公开档案站 [bannedbyanthropic.com](https://bannedbyanthropic.com)（开源仓库 [maxkle1nz/banned-by-anthropic-public](https://github.com/maxkle1nz/banned-by-anthropic-public)，欧洲 SEPA 细节另见 [banwave.io](https://banwave.io)）。遇到大面积扣款秒封或重复扣费的，也可以顺手往美国 FTC（[reportfraud.ftc.gov](https://reportfraud.ftc.gov/)）或欧盟消费者中心（[ECC-Net](https://commission.europa.eu/live-work-travel-eu/consumer-rights-and-complaints/resolve-your-consumer-complaint/european-consumer-centres-network-ecc-net_en)）交一份投诉记录。

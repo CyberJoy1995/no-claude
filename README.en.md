@@ -80,14 +80,14 @@ Disallow: /
 
 ### Banned Without Refund: Card Chargeback Guide
 
-**[Full illustrated tutorial, Stripe rule screenshots & dispute templates →](docs/chargeback.en.md)**
+**[Step-by-step guide, Stripe rule screenshots & dispute templates →](docs/chargeback.en.md)**
 
-Under [Stripe’s card-network monitoring rules](https://docs.stripe.com/disputes/monitoring-programs), Visa (VAMP) and Mastercard (ECP/ECM) track dispute rates by **transaction count**—imposing dispute fees, escalating monthly fines, and risking loss of card processing if thresholds are breached (consumer chargebacks alone will not topple cloud-invoiced enterprise giants like Anthropic, but they are the most effective lawful way for genuinely locked-out paying users to recover funds and impose real dispute costs). For genuine paid orders cut off without refund only:
+Claude’s web subscriptions run through Stripe. Visa and Mastercard penalize merchants by **dispute count ratio**, not dollar size—a \$20 dispute counts the same as \$1,000, adds a per-dispute fee, and sustained breaches can cost a merchant its card acceptance. Anthropic’s enterprise revenue runs through AWS and Google Cloud billing, so individual chargebacks won’t bankrupt it, but when you get locked out right after paying and support refuses a refund, a bank dispute gets your money back and makes the platform eat real dispute fees (only dispute genuine locked-out charges—never subscribe just to charge back):
 
-1. If you still want the account and chat history back, appeal first before calling your bank—filing a chargeback permanently blacklists the account and card and freezes internal tickets.
-2. Once you decide to recover your money, save the Stripe invoice, posted statement entry, and ban screenshot, and submit one billing ticket asking a human for a prorated refund of unused paid time (cite EU/UK 14-day rules where applicable; refund App Store / Google Play subscriptions through Apple or Google).
-3. If support refuses or loops, take those proofs to your card issuer under **Visa `13.1` / Mastercard `4853` (*Services not rendered*)**—never misreport it as a stolen card.
-4. Log redacted cases at [bannedbyanthropic.com](https://bannedbyanthropic.com) and report systematic post-payment lockouts to the US FTC or EU ECC-Net.
+1. If you still want the account and chat history back, appeal first and leave your bank out of it—a chargeback permanently blacklists the account and card and freezes open tickets.
+2. Once you just want your money back, save your Stripe invoice, posted bank entry, and ban screenshot, and send one billing ticket asking to refund the unused paid period (cite EU/UK 14-day rules where applicable; refund App Store / Google Play purchases through Apple or Google).
+3. When support refuses or ignores you, file a dispute with your card issuer under **Services Not Rendered (Visa `13.1` / Mastercard `4853`)**—do not report the card as stolen, or payment IP logs will sink your claim.
+4. Log a redacted report at [bannedbyanthropic.com](https://bannedbyanthropic.com) and file with the US FTC or EU ECC-Net if you have time.
 
 ---
 
