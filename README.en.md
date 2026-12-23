@@ -56,6 +56,7 @@ Submit new tools, blocklists, and verified cases via [CONTRIBUTING.md](CONTRIBUT
 | Area | Projects / Guides | What they do |
 | :--- | :--- | :--- |
 | MITNC license | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Canonical `MITNC-1.0` license (20k+ stars), excluding Anthropic and affiliates |
+| License family | [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) | Seven source-available licenses (GPLNC / AGPLNC / GPL2NC / MPLNC / LGPLNC / EUPLNC / BYNC) adding No-Claude terms to copyleft or attribution bases; public adoption exists for GPLNC, AGPLNC and BYNC |
 | Trackers | [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) · [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) · [declauded](https://github.com/delip/declauded) | Live dashboard ([mitncpulse.dev](https://mitncpulse.dev)), 400+ verified adopters list, and opt-out badges |
 | Repo guards | [no-claude/guard](https://github.com/no-claude/guard) · [no-claude-md](https://github.com/Learnmore-smart/no-claude-md) | One-command `.claudeignore`, refusal `CLAUDE.md`, `.claude/settings.json`, `robots.txt`, `tdmrep.json`, and GitHub Action |
 | Edge middleware | [Learnmore-smart/no-claude-middleware](https://github.com/Learnmore-smart/no-claude-middleware) | Zero-dependency L7 blocker for Workers, Next.js, Express, Hono, Fastify, and Node |
