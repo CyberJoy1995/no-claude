@@ -56,6 +56,7 @@ python3 scripts/export.py source --lang both --holder '权利人' --scope 'v1.0'
 | 方向 | 项目 / 方案 | 说明 |
 | :--- | :--- | :--- |
 | MITNC 协议 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | `MITNC-1.0` 原仓库（20k+ Stars），把 Anthropic 及关联方排除在外的类 MIT 协议 |
+| 许可证家族 | [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) | 七种 source-available 自定义许可（GPLNC / AGPLNC / GPL2NC / MPLNC / LGPLNC / EUPLNC / BYNC），在 copyleft 或署名底本上加入 No-Claude 条件；GPLNC、AGPLNC、BYNC 已有公开采用项目 |
 | 采用追踪 | [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) · [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) · [declauded](https://github.com/delip/declauded) | 实时看板（[mitncpulse.dev](https://mitncpulse.dev)）、400+ 采用项目核验目录与禁用表态徽章 |
 | 仓库禁读防线 | [no-claude/guard](https://github.com/no-claude/guard) · [no-claude-md](https://github.com/Learnmore-smart/no-claude-md) | 一键写入 `.claudeignore`、拒绝式 `CLAUDE.md`、`.claude/settings.json`、`robots.txt`、`tdmrep.json` 与 GitHub Action |
 | 边缘网关拦截 | [Learnmore-smart/no-claude-middleware](https://github.com/Learnmore-smart/no-claude-middleware) | 零依赖 L7 中间件，在 Workers、Next.js、Express、Hono、Fastify、Node 拦截爬虫与 `Claude-Agent` |
