@@ -4,9 +4,9 @@
 
 ## 网站 · Website
 
-[世界签名墙](https://noclaude.spacepixel.cn/)与[在线协议库](https://noclaude.spacepixel.cn/library/)已开放。声明和条款版本保持不变。
+[世界签名墙](https://fckclaude.com/)与[在线协议库](https://fckclaude.com/library/)已切换至正式域名 `fckclaude.com`（原 `noclaude.spacepixel.cn` 自动 301 跳转）。声明和条款版本保持不变。
 
-The public signature wall and library are live. The notice and draft versions are unchanged.
+The public signature wall and library now live at `https://fckclaude.com/` (with `noclaude.spacepixel.cn` 301-redirecting). The notice and draft versions are unchanged.
 
 ## v0.1.0-preview.1 · 2026-12-21
 
