@@ -41,7 +41,7 @@ AI 会先看项目现有的协议：已有开源项目默认只加 `NO-CLAUDE.md
 
 ### 3. 禁止 Anthropic 使用你的代码与数据
 
-如果是你自己的新项目（或所有贡献者都同意），直接把仓库里的 `LICENSE` 换成 [MITNC-1.0](https://github.com/the-shop/mitnc)（公开仓库会被 [mitncpulse.dev](https://mitncpulse.dev) 自动收录）；也可以从本仓库的 [40 份中英文协议草稿](kit/README.md) 里按类型导出（[源码](kit/assets/source.md)、[数据集](kit/assets/data.md)、[模型权重](kit/assets/weights.md)、[评测题库](kit/assets/benchmarks.md)、[论文](kit/assets/publication.md)、[商业与 API 合同](kit/services/api.md)）：
+如果是你自己的新项目（或所有贡献者都同意），直接把仓库里的 `LICENSE` 换成 [MITNC-1.1 / 1.0](https://github.com/the-shop/mitnc)（`1.0` 点名排除 Anthropic，`1.1` 按行为排除一切搞不对等限研或 VIP 圈地的模型机构；公开仓库会被 [mitncpulse.dev](https://mitncpulse.dev) 自动收录）；也可以从本仓库的 [40 份中英文协议草稿](kit/README.md) 里按类型导出（[源码](kit/assets/source.md)、[数据集](kit/assets/data.md)、[模型权重](kit/assets/weights.md)、[评测题库](kit/assets/benchmarks.md)、[论文](kit/assets/publication.md)、[商业与 API 合同](kit/services/api.md)）：
 
 ```sh
 python3 scripts/export.py --list
@@ -53,17 +53,18 @@ python3 scripts/export.py source --lang both --holder '权利人' --scope 'v1.0'
 
 ## 反制措施（持续更新）
 
-欢迎提交新的反制工具、拦截规则与维权案例（见 [参与指南](CONTRIBUTING.md)，最近更新：2026-12-21）：
+欢迎提交新的反制工具、拦截规则与维权案例（见 [参与指南](CONTRIBUTING.md)，最近更新：2026-12-29）：
 
 | 方向 | 项目 / 方案 | 说明 |
 | :--- | :--- | :--- |
-| MITNC 协议 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | `MITNC-1.0` 原仓库（20k+ Stars），把 Anthropic 及关联方排除在外的类 MIT 协议 |
-| 许可证家族 | [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) | 七种 source-available 自定义许可（GPLNC / AGPLNC / GPL2NC / MPLNC / LGPLNC / EUPLNC / BYNC），在 copyleft 或署名底本上加入 No-Claude 条件；GPLNC、AGPLNC、BYNC 已有公开采用项目 |
-| 采用追踪 | [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) · [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) · [declauded](https://github.com/delip/declauded) | 实时看板（[mitncpulse.dev](https://mitncpulse.dev)）、400+ 采用项目核验目录与禁用表态徽章 |
-| 仓库禁读防线 | [no-claude/guard](https://github.com/no-claude/guard) · [no-claude-md](https://github.com/Learnmore-smart/no-claude-md) | 一键写入 `.claudeignore`、拒绝式 `CLAUDE.md`、`.claude/settings.json`、`robots.txt`、`tdmrep.json` 与 GitHub Action |
+| MITNC 协议 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | 原仓库（25k+ Stars），提供排除 Anthropic 的 `MITNC-1.0` 与按不对等限研行为排除的 `MITNC-1.1` |
+| 衍生受限协议 | [PerryLink/nc-licenses](https://github.com/PerryLink/nc-licenses) · [try-works/apachenc](https://github.com/try-works/apachenc) · [MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) | 在 GPL / AGPL / MPL / Apache-2.0 底本上加入 No-Claude 条款（注：PerryLink 家族同时限制被许可人使用 Claude 工具；`MIT-NPAI` 排除全部闭源模型训练） |
+| 采用追踪 | [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) · [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) · [declauded](https://github.com/delip/declauded) | 实时看板（[mitncpulse.dev](https://mitncpulse.dev)）、2,750+ 采用项目核验目录（1,669 份 `LICENSE` 实证）与禁用表态徽章 |
+| 仓库禁读与水印 | [no-claude/guard](https://github.com/no-claude/guard) · [no-claude-md](https://github.com/Learnmore-smart/no-claude-md) · [no-claude-watermark](https://github.com/SevenKing9015/no-claude-watermark) | 一键写入 `.claudeignore`、拒绝式 `CLAUDE.md`、`robots.txt`、`tdmrep.json`、源码禁训水印与 Read 拦截钩子 |
 | 边缘网关拦截 | [Learnmore-smart/no-claude-middleware](https://github.com/Learnmore-smart/no-claude-middleware) | 零依赖 L7 中间件，在 Workers、Next.js、Express、Hono、Fastify、Node 拦截爬虫与 `Claude-Agent` |
-| IP 与网段封禁 | [anthropic-ip-blocklist](https://github.com/xaronnn/anthropic-ip-blocklist) · [LEXUGE/robotic](https://github.com/LEXUGE/robotic) · [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | Anthropic IPv4/IPv6、来源网段与 AI 爬虫 UA 清单（附 Cloudflare WAF / Nginx / `nftables` 配置） |
-| 防火墙与蜜罐 | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) · [nepenthes-py](https://github.com/NEPENTHESWEB/nepenthes-py) · [Pyison](https://github.com/JonasLong/Pyison) · [Sarracenia](https://github.com/amenyxia/Sarracenia) | Web AI 请求校验防火墙，以及把无视规则的爬虫困在无限假页面迷宫中的反 AI 蜜罐（Tarpit） |
+| IP 与网段封禁 | [anthropic-ip-blocklist](https://github.com/xaronnn/anthropic-ip-blocklist) · [LEXUGE/robotic](https://github.com/LEXUGE/robotic) · [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | Anthropic IPv4/IPv6、来源网段与 AI 爬虫 UA 清单（附 Cloudflare WAF / Nginx / Caddy / HAProxy / `nftables` 配置） |
+| 防火墙与蜜罐 | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) · [0x4D31/finch](https://github.com/0x4D31/finch) · [nepenthes-py](https://github.com/NEPENTHESWEB/nepenthes-py) · [Pyison](https://github.com/JonasLong/Pyison) · [Sarracenia](https://github.com/amenyxia/Sarracenia) | Web AI 校验防火墙、JA3/JA4 TLS 指纹反代（识破伪造 UA 爬虫）与无限假页面迷宫蜜罐（Tarpit） |
+| 客户端暗桩自查 | [claude-risk-control-report](https://github.com/LiteLoaderCC/claude-risk-control-report) · [Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) | 三端风控上报逆向报告、桌面端加密指纹模块 `umber-finch`（153 项系统采集，`20.3155.2` 曝光后移除）离线自查脚本与 CLI 遥测切断方案 |
 | 仓库取证扫描 | [tornikeo/declaude](https://github.com/tornikeo/declaude) | 只读扫描器，排查仓库中由 Claude 留下的静默覆盖、植入规则、隐藏拒绝与密钥泄露 |
 | 清除提交署名 | [anascs12/no-claude-coauthor](https://github.com/anascs12/no-claude-coauthor) · [Zingzy/no-claude-coauthor](https://github.com/Zingzy/no-claude-coauthor) · [ediiloupatty/declaude](https://github.com/ediiloupatty/declaude) | Git 钩子、插件与历史重写工具，剥离 `Co-Authored-By: Claude` 并刷新贡献者列表 |
 | 封号拒付维权 | [图文教程与模板](docs/chargeback.zh-CN.md) · [banned-by-anthropic](https://github.com/maxkle1nz/banned-by-anthropic-public) · [banwave.io](https://banwave.io) | Visa `13.1` / 万事达 `4853` 发卡行拒付实操教程（含 Stripe 规则核验截图）、封号档案库（[bannedbyanthropic.com](https://bannedbyanthropic.com)） |
@@ -81,6 +82,17 @@ User-agent: Claude-SearchBot
 Disallow: /
 ```
 
+### 自查桌面端暗桩与切断 CLI 后台遥测
+
+2026 年 12 月[逆向报告](https://github.com/LiteLoaderCC/claude-risk-control-report)证实：Claude Desktop（`19.28495.x`–`20.3155.1`）曾内置需服务端下发密钥激活的 `umber-finch` 加密模块，在后台执行 153 次系统查询（采集硬件、进程加载模块、代理、`hosts` 与监听端口，曝光后于 `20.3155.2` 移除），可用 [Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) 离线自查本机是否被激活上报过。此外，**Claude Code CLI 即使把 `ANTHROPIC_BASE_URL` 指向第三方中转，仍会往写死的 `api.anthropic.com` 直连上报事件日志与网关类型**，需在 Shell 环境显式关闭非必要外连：
+
+```sh
+export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
+export DISABLE_TELEMETRY=1
+export DISABLE_ERROR_REPORTING=1
+export CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS=1
+```
+
 ### 封号不退款：找发卡行拒付（Chargeback）
 
 **[详细图文流程、Stripe 规则截图与中英文申诉模板 →](docs/chargeback.zh-CN.md)**
@@ -90,7 +102,7 @@ Anthropic 网页端订阅走 Stripe 刷卡通道。Visa 和万事达都按「争
 1. 还想申诉找回账号和聊天记录，就别找银行；一旦提了拒付，账号和这张卡基本会被永久拉黑，官方工单也会直接停掉。
 2. 决定不要号、只要钱：存好 Stripe 收据、银行入账记录和封号页面截图，先给官方发一封工单要求退还剩下没用的天数（欧盟、英国用户直接提 14 天法定退款；App Store / Google Play 订阅直接找苹果或谷歌退）。
 3. 客服拿模板打发或不回，直接找发卡行客服，选 **「未提供已付费服务」（Visa 码 `13.1` / 万事达码 `4853`）** 提交易争议——千万别报成「盗刷」，报盗刷一查付款 IP 就会输。
-4. 顺手把脱敏经过记到 [bannedbyanthropic.com](https://bannedbyanthropic.com)，有精力再向美国 FTC 或欧盟 ECC-Net 投一份记录。
+4. 顺手把脱敏经过记到 [bannedbyanthropic.com](https://bannedbyanthropic.com)，有精力再向美国 FTC 或欧盟 ECC-Net 投一份记录；欧盟和英国用户还可以直接发 GDPR 第 15/17 条个人数据调取与删除请求，迫使人工合规团队介入，打破机器人客服死循环。
 
 ---
 

@@ -41,7 +41,7 @@ You can also put [NO-CLAUDE.md](NO-CLAUDE.md) ([20 languages](translations/READM
 
 ### 3. Block Anthropic From Using Your Code & Data
 
-For your own new project (or with all contributors’ agreement), replace `LICENSE` with [MITNC-1.0](https://github.com/the-shop/mitnc) (public repos are picked up automatically by [mitncpulse.dev](https://mitncpulse.dev)), or export a matching version from our [40 bilingual drafts](kit/README.md) ([code](kit/assets/source.md), [datasets](kit/assets/data.md), [weights](kit/assets/weights.md), [benchmarks](kit/assets/benchmarks.md), [papers](kit/assets/publication.md), [commercial & API contracts](kit/services/api.md)):
+For your own new project (or with all contributors’ agreement), replace `LICENSE` with [MITNC-1.1 / 1.0](https://github.com/the-shop/mitnc) (`1.0` excludes Anthropic by name; `1.1` excludes any lab imposing asymmetric research restrictions or VIP gating—public repos are picked up automatically by [mitncpulse.dev](https://mitncpulse.dev)), or export a matching version from our [40 bilingual drafts](kit/README.md) ([code](kit/assets/source.md), [datasets](kit/assets/data.md), [weights](kit/assets/weights.md), [benchmarks](kit/assets/benchmarks.md), [papers](kit/assets/publication.md), [commercial & API contracts](kit/services/api.md)):
 
 ```sh
 python3 scripts/export.py --list
@@ -53,17 +53,18 @@ python3 scripts/export.py source --lang en --holder 'Rightsholder' --scope 'v1.0
 
 ## Countermeasures (Continuously Updated)
 
-Submit new tools, blocklists, and verified cases via [CONTRIBUTING.md](CONTRIBUTING.md) (last updated: 2026-12-21):
+Submit new tools, blocklists, and verified cases via [CONTRIBUTING.md](CONTRIBUTING.md) (last updated: 2026-12-29):
 
 | Area | Projects / Guides | What they do |
 | :--- | :--- | :--- |
-| MITNC license | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Canonical `MITNC-1.0` license (20k+ stars), excluding Anthropic and affiliates |
-| License family | [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) | Seven source-available licenses (GPLNC / AGPLNC / GPL2NC / MPLNC / LGPLNC / EUPLNC / BYNC) adding No-Claude terms to copyleft or attribution bases; public adoption exists for GPLNC, AGPLNC and BYNC |
-| Trackers | [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) · [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) · [declauded](https://github.com/delip/declauded) | Live dashboard ([mitncpulse.dev](https://mitncpulse.dev)), 400+ verified adopters list, and opt-out badges |
-| Repo guards | [no-claude/guard](https://github.com/no-claude/guard) · [no-claude-md](https://github.com/Learnmore-smart/no-claude-md) | One-command `.claudeignore`, refusal `CLAUDE.md`, `.claude/settings.json`, `robots.txt`, `tdmrep.json`, and GitHub Action |
+| MITNC license | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Canonical repo (25k+ stars) shipping `MITNC-1.0` (excludes Anthropic) and conduct-based `MITNC-1.1` (excludes asymmetric research capture) |
+| License variants | [PerryLink/nc-licenses](https://github.com/PerryLink/nc-licenses) · [try-works/apachenc](https://github.com/try-works/apachenc) · [MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) | No-Claude adaptations of GPL / AGPL / MPL / Apache-2.0 (note: PerryLink’s family also bars licensees from using Claude tools; `MIT-NPAI` excludes all closed-weight AI training) |
+| Trackers | [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) · [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) · [declauded](https://github.com/delip/declauded) | Live dashboard ([mitncpulse.dev](https://mitncpulse.dev)), 2,750+ adopted projects directory (1,669 confirmed `LICENSE` files), and opt-out badges |
+| Repo guards | [no-claude/guard](https://github.com/no-claude/guard) · [no-claude-md](https://github.com/Learnmore-smart/no-claude-md) · [no-claude-watermark](https://github.com/SevenKing9015/no-claude-watermark) | One-command `.claudeignore`, refusal `CLAUDE.md`, `robots.txt`, `tdmrep.json`, source watermarks, and Read hooks |
 | Edge middleware | [Learnmore-smart/no-claude-middleware](https://github.com/Learnmore-smart/no-claude-middleware) | Zero-dependency L7 blocker for Workers, Next.js, Express, Hono, Fastify, and Node |
-| IP & networks | [anthropic-ip-blocklist](https://github.com/xaronnn/anthropic-ip-blocklist) · [LEXUGE/robotic](https://github.com/LEXUGE/robotic) · [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | Anthropic IPv4/IPv6, ASN, and crawler UA blocklists (Cloudflare WAF, Nginx, `nftables`) |
-| Firewalls & tarpits | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) · [nepenthes-py](https://github.com/NEPENTHESWEB/nepenthes-py) · [Pyison](https://github.com/JonasLong/Pyison) · [Sarracenia](https://github.com/amenyxia/Sarracenia) | Web AI challenge firewall and Markov-maze tarpits draining uncooperative scrapers |
+| IP & networks | [anthropic-ip-blocklist](https://github.com/xaronnn/anthropic-ip-blocklist) · [LEXUGE/robotic](https://github.com/LEXUGE/robotic) · [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | Anthropic IPv4/IPv6, ASN, and crawler UA blocklists (Cloudflare WAF, Nginx, Caddy, HAProxy, `nftables`) |
+| Firewalls & tarpits | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) · [0x4D31/finch](https://github.com/0x4D31/finch) · [nepenthes-py](https://github.com/NEPENTHESWEB/nepenthes-py) · [Pyison](https://github.com/JonasLong/Pyison) · [Sarracenia](https://github.com/amenyxia/Sarracenia) | Web AI challenge firewall, JA3/JA4 TLS fingerprint proxy catching UA spoofers, and Markov-maze tarpits |
+| Client telemetry audit | [claude-risk-control-report](https://github.com/LiteLoaderCC/claude-risk-control-report) · [Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) | Reverse-engineering report on Desktop/CLI/Android telemetry, offline checker for Desktop’s hidden `umber-finch` device-fingerprinting module (removed in `20.3155.2`), and CLI telemetry kill-switches |
 | Forensics | [tornikeo/declaude](https://github.com/tornikeo/declaude) | Read-only scanner for silent overrides, planted rules, hidden denials, and secret leaks left by Claude |
 | Attribution | [anascs12/no-claude-coauthor](https://github.com/anascs12/no-claude-coauthor) · [Zingzy/no-claude-coauthor](https://github.com/Zingzy/no-claude-coauthor) · [ediiloupatty/declaude](https://github.com/ediiloupatty/declaude) | Git hooks, plugins, and history scrubbers removing `Co-Authored-By: Claude` |
 | Ban & chargeback | [Tutorial & Templates](docs/chargeback.en.md) · [banned-by-anthropic](https://github.com/maxkle1nz/banned-by-anthropic-public) · [banwave.io](https://banwave.io) | Step-by-step Visa `13.1` / MC `4853` chargeback guide (with Stripe rule screenshots) and lockout archive ([bannedbyanthropic.com](https://bannedbyanthropic.com)) |
@@ -81,6 +82,17 @@ User-agent: Claude-SearchBot
 Disallow: /
 ```
 
+### Check Desktop Fingerprinting & Cut CLI Background Telemetry
+
+A December 2026 [reverse-engineering report](https://github.com/LiteLoaderCC/claude-risk-control-report) found that Claude Desktop (`19.28495.x`–`20.3155.1`) shipped an encrypted `umber-finch` WASM module unlocked remotely after sign-in, running 153 native queries across hardware, loaded modules, proxy/`hosts` settings, and listening ports (removed in `20.3155.2` after disclosure); run [Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) offline to see if it activated on your machine. In addition, **pointing `ANTHROPIC_BASE_URL` at a third-party relay in Claude Code CLI does not stop telemetry**—the CLI still phones home to hardcoded `api.anthropic.com` with `custom_base_url` and gateway fingerprints unless you explicitly export:
+
+```sh
+export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
+export DISABLE_TELEMETRY=1
+export DISABLE_ERROR_REPORTING=1
+export CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS=1
+```
+
 ### Banned Without Refund: Card Chargeback Guide
 
 **[Step-by-step guide, Stripe rule screenshots & dispute templates →](docs/chargeback.en.md)**
@@ -90,7 +102,7 @@ Claude’s web subscriptions run through Stripe. Visa and Mastercard penalize me
 1. If you still want the account and chat history back, appeal first and leave your bank out of it—a chargeback permanently blacklists the account and card and freezes open tickets.
 2. Once you just want your money back, save your Stripe invoice, posted bank entry, and ban screenshot, and send one billing ticket asking to refund the unused paid period (cite EU/UK 14-day rules where applicable; refund App Store / Google Play purchases through Apple or Google).
 3. When support refuses or ignores you, file a dispute with your card issuer under **Services Not Rendered (Visa `13.1` / Mastercard `4853`)**—do not report the card as stolen, or payment IP logs will sink your claim.
-4. Log a redacted report at [bannedbyanthropic.com](https://bannedbyanthropic.com) and file with the US FTC or EU ECC-Net if you have time.
+4. Log a redacted report at [bannedbyanthropic.com](https://bannedbyanthropic.com) and file with the US FTC or EU ECC-Net if you have time; EU/UK users can also submit a GDPR Art. 15/17 data access & deletion request to force human compliance handling out of automated bot loops.
 
 ---
 
