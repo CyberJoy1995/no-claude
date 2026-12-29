@@ -4,6 +4,8 @@
 
 **我们愿意开源作品，但是不代表认同了霸权协议！**
 
+[![世界签名墙](https://fckclaude.com/badge/wall.svg)](https://fckclaude.com/) [![No Claude](badge.svg)](#2-添加徽章与声明)
+
 **[世界签名墙](https://fckclaude.com/)** · [添加协议](#禁止-claude-阅读使用你的源代码将协议添加到你的项目) · [反制措施](#反制措施持续更新) · [背景](#背景) · [40 份协议库](kit/README.md) · [发行版本](https://github.com/CyberJoy1995/no-claude/releases)
 
 [中文](translations/zh-Hans.md) · [English](README.en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md) · [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md)<br>

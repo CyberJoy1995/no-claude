@@ -4,6 +4,8 @@
 
 **We share our work as open source. That does not mean we accept hegemonic terms!**
 
+[![World signature wall](https://fckclaude.com/badge/wall.svg)](https://fckclaude.com/) [![No Claude](badge.svg)](#2-add-badge--statement)
+
 **[World signature wall](https://fckclaude.com/)** · [Add to project](#stop-claude-from-reading-or-using-your-source-code--add-to-your-project) · [Countermeasures](#countermeasures-continuously-updated) · [Background](#background) · [40 draft clauses](kit/README.md) · [Releases](https://github.com/CyberJoy1995/no-claude/releases)
 
 [中文](README.md) · [English](translations/en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md) · [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md)<br>
