@@ -1,12 +1,12 @@
 <div align="center">
 
-[![No Claude · Even without Claude, humanity will keep exploring the stars.](assets/banner-en.png)](https://fckclaude.com/)
+[![No Claude · Even without Claude, humanity will keep exploring the stars.](assets/banner-en.png)](https://noclaude.spacepixel.cn/?home=1)
 
 **We share our work as open source. That does not mean we accept hegemonic terms!**
 
-[![World signature wall](https://fckclaude.com/badge/wall.svg)](https://fckclaude.com/) [![No Claude](badge.svg)](#2-add-badge--statement)
+[![World signature wall](https://noclaude.spacepixel.cn/badge/wall.svg?v=2)](https://noclaude.spacepixel.cn/?home=1) [![No Claude](badge.svg)](#2-add-badge--statement)
 
-**[World signature wall](https://fckclaude.com/)** · [Add to project](#stop-claude-from-reading-or-using-your-source-code--add-to-your-project) · [Countermeasures](#countermeasures-continuously-updated) · [Background](#background) · [40 draft clauses](kit/README.md) · [Releases](https://github.com/CyberJoy1995/no-claude/releases)
+**[World signature wall](https://noclaude.spacepixel.cn/?home=1)** · [Add to project](#stop-claude-from-reading-or-using-your-source-code--add-to-your-project) · [Countermeasures](#countermeasures-continuously-updated) · [Background](#background) · [40 draft clauses](kit/README.md) · [Releases](https://github.com/CyberJoy1995/no-claude/releases)
 
 [中文](README.md) · [English](translations/en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md) · [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md)<br>
 [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md) · [繁體中文](translations/zh-Hant.md) · [Italiano](translations/it.md) · [Türkçe](translations/tr.md) · [Tiếng Việt](translations/vi.md) · [Nederlands](translations/nl.md) · [Polski](translations/pl.md) · [Українська](translations/uk.md) · [فارسی](translations/fa.md)
@@ -117,7 +117,7 @@ At the same time, developers have long faced heavy-handed account bans and billi
 ## World Signature Wall
 
 <div align="center">
-  <a href="https://fckclaude.com/">
+  <a href="https://noclaude.spacepixel.cn/?home=1">
     <img src="assets/preview/en-default.jpg" alt="World signature wall · Map" width="880">
   </a>
 </div>

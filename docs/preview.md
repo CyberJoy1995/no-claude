@@ -1,8 +1,8 @@
 # No Claude · 世界签名墙
 
-[访问网站 · Website](https://fckclaude.com/)　·　[在线协议库 · Library](https://fckclaude.com/library/)　·　[项目引用 · Use the notice](../USE.md)
+[访问网站 · Website](https://noclaude.spacepixel.cn/?home=1)　·　[在线协议库 · Library](https://noclaude.spacepixel.cn/library/?home=1)　·　[项目引用 · Use the notice](../USE.md)
 
-[![No Claude · 世界签名墙](../assets/preview/zh-CN-default.jpg)](https://fckclaude.com/)
+[![No Claude · 世界签名墙](../assets/preview/zh-CN-default.jpg)](https://noclaude.spacepixel.cn/?home=1)
 
 [English screenshot](../assets/preview/en-default.jpg)
 
