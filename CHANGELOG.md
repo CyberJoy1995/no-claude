@@ -4,9 +4,9 @@
 
 ## 网站 · Website
 
-2026-12-30 · [世界签名墙](https://noclaude.spacepixel.cn/?home=1)与[在线协议库](https://noclaude.spacepixel.cn/library/?home=1)恢复使用 `noclaude.spacepixel.cn`。在其他域名保存过签名恢复文件的用户可以[导入文件](https://noclaude.spacepixel.cn/?home=1#import)。声明和条款版本保持不变。
+[世界签名墙](https://fckclaude.com/)与[在线协议库](https://fckclaude.com/library/)已切换至正式域名 `fckclaude.com`（原 `noclaude.spacepixel.cn` 自动 301 跳转）。声明和条款版本保持不变。
 
-The [signature wall](https://noclaude.spacepixel.cn/?home=1) and [library](https://noclaude.spacepixel.cn/library/?home=1) are back on `noclaude.spacepixel.cn`. You can [import a saved recovery file](https://noclaude.spacepixel.cn/?home=1#import) from the previous domain. The notice and draft versions are unchanged.
+The public signature wall and library now live at `https://fckclaude.com/` (with `noclaude.spacepixel.cn` 301-redirecting). The notice and draft versions are unchanged.
 
 ## v0.1.0-preview.1 · 2026-12-21
 
