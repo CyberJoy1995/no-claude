@@ -6,7 +6,7 @@
 
 [![世界签名墙](https://fckclaude.com/badge/wall.svg)](https://fckclaude.com/) [![No Claude](badge.svg)](#2-添加徽章与声明)
 
-**[世界签名墙](https://fckclaude.com/)** · [添加协议](#禁止-claude-阅读使用你的源代码将协议添加到你的项目) · [反制措施](#反制措施持续更新) · [背景](#背景) · [40 份协议库](kit/README.md) · [发行版本](https://github.com/CyberJoy1995/no-claude/releases)
+**[世界签名墙](https://fckclaude.com/)** · [添加协议](#禁止-claude-阅读使用你的源代码将协议添加到你的项目) · [反制措施](#反制措施持续更新) · [交流群](#交流群) · [背景](#背景) · [40 份协议库](kit/README.md) · [发行版本](https://github.com/CyberJoy1995/no-claude/releases)
 
 [中文](translations/zh-Hans.md) · [English](README.en.md) · [Français](translations/fr.md) · [Русский](translations/ru.md) · [Español](translations/es.md) · [العربية](translations/ar.md) · [Deutsch](translations/de.md) · [日本語](translations/ja.md) · [한국어](translations/ko.md) · [Português](translations/pt.md)<br>
 [हिन्दी](translations/hi.md) · [Bahasa Indonesia](translations/id.md) · [繁體中文](translations/zh-Hant.md) · [Italiano](translations/it.md) · [Türkçe](translations/tr.md) · [Tiếng Việt](translations/vi.md) · [Nederlands](translations/nl.md) · [Polski](translations/pl.md) · [Українська](translations/uk.md) · [فارسی](translations/fa.md)
@@ -120,6 +120,13 @@ Anthropic 网页端订阅走 Stripe 刷卡通道。Visa 和万事达都按「争
   <a href="https://fckclaude.com/">
     <img src="assets/preview/zh-CN-default.jpg" alt="世界签名墙 · 默认地图" width="880">
   </a>
+</div>
+
+## 交流群
+
+<div align="center">
+  <img src="assets/wechat-group.jpg" alt="No Claude 微信交流群二维码" width="260">
+  <p>微信扫码加入 <strong>No Claude</strong> 讨论群（协议接入、爬虫反制与维权经验交流；当前二维码 2027-01-08 前有效，过期后可提 Issue 提醒更新）。</p>
 </div>
 
 ## 说明

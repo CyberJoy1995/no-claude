@@ -122,6 +122,13 @@ At the same time, developers have long faced heavy-handed account bans and billi
   </a>
 </div>
 
+## Community
+
+<div align="center">
+  <img src="assets/wechat-group.jpg" alt="No Claude WeChat Group QR Code" width="260">
+  <p>Scan with WeChat to join the <strong>No Claude</strong> discussion group (current QR valid until 2027-01-08; open an issue if expired).</p>
+</div>
+
 ## Notes
 
 Adding a statement leaves your existing open-source license untouched and cannot revoke prior permissions. Entity-excluding licenses (`MITNC-1.0`) fall outside [Open Source Definition §5](https://opensource.org/osd) and are source-available—do not label them as standard MIT, Apache, GPL, or CC. Our [40 bilingual drafts](kit/README.md) ([JSON index](kit/index.json) · [checklist](docs/usage.md)) are 0.1 discussion drafts pending legal review. Preserves The Shop’s [original commit](https://github.com/the-shop/mitnc/commit/c60939f0d38bcd3368c16680de33d2cf96adb87a), [README](upstream/README.md), and [MITNC-1.0](LICENSE); third-party assets and [Unicode data](translations/UNICODE-LICENSE.txt) keep their own terms, and the signature wall is maintained separately. Verify [v0.1.0-preview.1](https://github.com/CyberJoy1995/no-claude/releases/tag/v0.1.0-preview.1) with `SHA256SUMS`; cite via [CITATION.cff](CITATION.cff).
